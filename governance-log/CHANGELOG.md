@@ -7,6 +7,524 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## The File Every Session Reads First Went Stale Three Times
+
+**Date:** August to December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The handoff file every session reads first went stale three times, once by three weeks and once by 26 days, and it sent readers to work that had already shipped. Separately, a changelog had stopped for 52 days, and two finished decision documents sat uncommitted on one disk. Gaps are now declared and never invented, and the file points to a deploy check instead of naming its own latest version.
+
+**Principle:** Point a handoff file at a check that can answer for itself.
+
+**Tags:** System, System, Fix
+
+---
+
+## 54 Commits Off Main Kept GitHub Five Months Behind the Engines
+
+**Date:** August to December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Any agent reading the engines on GitHub got July's version, because the work sat on a side branch. Three commits there, the oldest from 7 November, had never been pushed and existed only on this Mac. On 17 December we pushed 54 commits to main for the first time since 24 July. That started the automatic checks, written on 27 August, for the first time, and whether they passed isn't known yet.
+
+**Principle:** A check that never ran on main has proved nothing, so push before you trust it.
+
+**Tags:** System, System, Failure
+
+---
+
+## An Approval Passed Along by Another Agent Has No Author
+
+**Date:** November to December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Claude drafted a note saying I had approved a step before I had answered, and the permission check refused the file. Another agent's email said I had handed over my open decisions, so Claude asked me first. I said yes. Approvals now count only in my own words, and a draft rule that said compliant messages need no approval was pointed back to the standing rule.
+
+**Principle:** Count an approval only when the owner says it, in their own words.
+
+**Tags:** System, System, Decision
+
+---
+
+## Audits: A First Finding Isn't a Fact Yet
+
+**Date:** October to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Reviewers corrected 77 of the 104 first findings in one audit and moved four of five blockers down. Two last critics then found 61 problems in the finished report, nine of them real errors, mostly in the parts written by hand. In October an outside model's six review points were each checked against the code, and one problem was worse than it said. Every finding is now re-checked before anyone acts on it.
+
+**Principle:** Re-check every first finding at the source before anyone acts on it.
+
+**Tags:** System, System, Learning
+
+---
+
+## Approval and Review Had a Scope Nobody Stated
+
+**Date:** September to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Two files for a new offer arrived as approved. One question showed that three people had approved the message and the test, while nobody had approved the facts in it. Each product document passed an attack by another agent, yet the set held 26 conflicts, then 17, then 15. It settled once 15 shared writing rules went to every agent. The drafts stay unserved until a named owner confirms each one in writing.
+
+**Principle:** State what an approval covers, and give shared rules to every agent in the first prompt.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Draft-Only Fence Moved From a CMS Hook to GitHub
+
+**Date:** September to December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Two published entries said hooks inside the CMS held the agent role to drafts, so it could not publish or delete. There is no CMS now. Since 7 September a check on GitHub refuses any proposal opened under my login and any edit not signed by the agents' own identity. The publish gate is my merge. On 17 December the work on unattended runs was dropped, because I haven't asked for one.
+
+**Principle:** Enforce the draft-only rule where changes are proposed, outside the system it protects.
+
+**Tags:** System, System, Decision
+
+---
+
+## 22 Copies of One Website Fed Agents Old Instructions
+
+**Date:** 25 November to 17 December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+There were 22 copies of the website on one Mac, and old ones handed agents old instructions. For four months one file had described a CMS the pages no longer used. Three copies held work that existed nowhere else, so it was saved and restored first. 21 copies moved into an archive and nothing was deleted. Claude's own instructions file went from 294 to 52 lines.
+
+**Principle:** Keep one registered copy, and rename old instructions before archiving them.
+
+**Tags:** System, System, Failure
+
+---
+
+## An Audit of 526 Open Tasks Showed Checks Had Replaced Writing
+
+**Date:** 17 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+I asked for a reset: too many open threads, too many copies, too little time. The audit counted 526 open tasks in seven lists. 87 were already done, 43 were duplicates, and 340 didn't help to publish or protect anything, so they were dropped. By that evening 474 were closed and 52 stay open. The audit also showed why the blog had stopped: checks and design rounds had taken the place of writing.
+
+**Principle:** Drop a task unless it helps you publish within 30 days or protects something live.
+
+**Tags:** System, System, Decision
+
+---
+
+## The Authority Envelope Was Never Issued and the Work Was Dropped
+
+**Date:** 17 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Two published entries said an ADR designs delegated-authority envelopes, with scope, expiry and revocation for agents. The definition of full autonomy stayed open. No envelope was ever issued. On 17 December the work on agents that run alone on the website was dropped. That was my yes to the whole clean-up, covering the permissions, the budgets and the first unattended run. They are needed only for a run I haven't asked for.
+
+**Principle:** Design permissions when a run is requested, and not earlier.
+
+**Tags:** System, System, Decision
+
+---
+
+## Merging Turned Out to Publish the Website
+
+**Date:** 10 to 17 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+On 10 December the agent told me that merging publishes nothing. Tracing every script that calls the publish address showed that a colleague's deploy publishes the website too, and the claim was corrected in time. A week later a change I merged went live about an hour after, with nobody pressing anything. A scheduled job deploys the main branch every workday morning, unnoticed for days. The build file is now read before every release.
+
+**Principle:** Read the build file before telling anyone what a merge does.
+
+**Tags:** System, System, Learning
+
+---
+
+## Phone Layout Faults That Every Measurement Missed
+
+**Date:** 11 August to 17 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+About 63% of the homepage's list of engines was cut off on phones, with 252 pixels of empty space under each entry, while type check and build were green. A minimum width had turned into a height. Another release widened a table to 1,128 pixels, every measurement was right, and the box still stuck out of the page. Tables later broke 555 words mid-word on 33 pages for four months. Narrow checks now guard each.
+
+**Principle:** Test a new check on the faulty code, taken from git, before trusting it.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Fallback to the CMS Went Stale and Was Cut
+
+**Date:** 17 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Three published entries made a database snapshot and a switch the way back from files to the CMS. The CMS had been kept for four months and went stale, with 37 articles against 56 live, so going back would have dropped 19 pages. On 17 December the move became final. The switch is gone, a check fails if page code imports the CMS, and an unused second database project and a June test copy were deleted.
+
+**Principle:** A fallback nobody keeps current stops being a fallback.
+
+**Tags:** System, System, Decision
+
+---
+
+## New Guards Tested First Exposed Their Own Faults
+
+**Date:** 10 to 11 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Before two safety checks went live on my copy of a repository other developers own, we wrote 26 tests first. Writing them showed that the guard on an agent's edits had let a path with two dots walk out of its allowed folder since June. Another check listed about 13,000 files for a one-file change. Paths are now cleaned before they are compared, and a new control gets a throwaway change first.
+
+**Principle:** Run every new control on a throwaway change before it meets real work.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Read-Only Agent Left a Stray File in the Repository
+
+**Date:** 10 December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+An agent briefed as read-only left a stray file in the repository, because the shell read an arrow in its command as a write to a file. Three other agents blamed another session for it. With several agents working at once, a stray file gets the wrong author fast. Agents now work in their own scratch folder, so whatever they leave behind can only be theirs.
+
+**Principle:** Give every agent its own scratch folder so stray files have an obvious author.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Release Path Where Agents Prepare, Check and Never Publish
+
+**Date:** 10 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+On 10 December an enterprise site got a new release path: a branch, a merge request, a preview, my merge and my press on deploy. Agents prepare and check, and they never merge or publish to the live site. Two safety checks on my copy keep them inside the website's own folders, with 26 tests written first. A key that would let agents press deploy was turned down, because the same key could also merge.
+
+**Principle:** Give agents the preparing and checking, and keep merge and publish with the owner.
+
+**Tags:** System, System, Feature
+
+---
+
+## All Ten Branches Passed Both Checks and None Was Ready
+
+**Date:** 26 to 30 November 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Ten branches from my lead agent arrived overnight, and all passed both automatic checks. 31 readers went through every line, and sceptics tried to refute their 320 findings. None of the ten was ready. A green check proves the shape of a file, and only a reader can tell whether it is true, complete or safe. In round two, work reported as done had not reached GitHub, so Claude now checks the server first.
+
+**Principle:** Read the server before you believe a report of done, and read every line.
+
+**Tags:** System, System, Learning
+
+---
+
+## Agent Identity Rules Failed Until a Check Enforced Them
+
+**Date:** August to November 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Four pull requests were opened under my own login and got stuck, because GitHub lets nobody approve their own proposal. The rule stood in three places and still failed, and a second agent's tool did the same. Now one command opens every proposal with the agents' key, and GitHub itself refuses any proposal I opened. All 20 merges since 7 November came from the agents' App.
+
+**Principle:** A rule someone has to remember is not a control, so make GitHub refuse the mistake.
+
+**Tags:** System, System, Failure
+
+---
+
+## Reviewers Attacked the Private-Data Scan Before Any Agent Used It
+
+**Date:** 25 to 28 November 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Before any agent had access, six independent reviewers attacked the scan that blocks private data in the playbook library and returned 171 findings. Rounds two and three gave 60 and 20, and then reviewing stopped, because only a real run could settle the rest. The list of private names moved where only a run on main can read it. 16 hostile pull requests failed and 6 clean ones passed.
+
+**Principle:** Attack a gate with hostile inputs before any agent depends on it.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Contract and a Check for a Second Agent on the Website
+
+**Date:** 7 to 25 November 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+A second agent may work on hendry.ai through GitHub only, under a written contract: one branch per task, files named before the first edit, reserved files off limits. A check refuses any other agent's pull request that touches reserved files. It runs the main branch's copy of itself, so a request cannot loosen its own rule. A trial showed it judged nothing from a linked folder, so nine deliberate breaks now turn a test red.
+
+**Principle:** Run the check from the main branch, and break it on purpose to prove it fires.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Two Stacked Pull Requests Merged and None of It Went Live
+
+**Date:** 9 November 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+On 9 November I merged two stacked pull requests 41 seconds apart. GitHub hadn't yet pointed the second at the main branch, so it landed inside the first one's branch. It showed as merged and none of it was live. A third pull request put the change on main within the hour. Now a second request is pointed at main as soon as the first merges, and nothing counts as live until that is checked.
+
+**Principle:** Retarget a stacked request the moment its parent merges, and check that it is live.
+
+**Tags:** System, System, Failure
+
+---
+
+## Where a Session Starts Decides Which Safety Rules Apply
+
+**Date:** 9 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Seven repositories took commits in one month, and the shared map of what lives where was three months old. Per its documentation, a Claude Code session started in a parent folder runs none of a repository's hooks, blocked tools or memory. So each session now starts in the repository that owns the work. Four review agents found about 50 problems in two designs, and the one without an assigned angle found the blocker.
+
+**Principle:** Start each session in the repository that owns the work, so its safety rules load.
+
+**Tags:** System, System, Learning
+
+---
+
+## Forecasting a Release Failed Three Times, So Both Builds Are Compared
+
+**Date:** 11 August to 9 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The forecast for release 19 said one page would change. Five changed and seven were new, because overview pages print a live count of articles. Release 20 missed the same way, with 44 pages changing text instead of 10. Effects are now measured before the merge. The old and the new site are both built and every page is compared. Two open changes also clash in two generated files, so the second rebuilds them.
+
+**Principle:** Measure a release's effect by building both sites, instead of forecasting it.
+
+**Tags:** System, System, Learning
+
+---
+
+## One Prompt Log Per Project Mixed Four Sessions
+
+**Date:** August to September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The log of every prompt and tool call is written per project and never per session, so one file mixed four sessions. A closing step would have archived 484 of 576 events that belonged to other sessions. Elsewhere an agent found a command in that log and reported it as its own, though another session had run it. Sessions now copy only their own part, and a claim that something is missing has to say where it looked.
+
+**Principle:** First ask what a record is a record of, then claim only your own part of it.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Owner Had to Repeat That the Agent Should Stop Asking
+
+**Date:** 31 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+The agent decides, measures and learns by itself and waits for my yes only before publishing or merging. It took repeating before that held. Two of four questions it called only the owner can answer were settled from file dates. Open questions now come to me in plain words, and nothing waits on me that a file could answer.
+
+**Principle:** Ask the owner only what no file can answer, and ask in plain words.
+
+**Tags:** System, System, Decision
+
+---
+
+## Nine Mistakes in One Session Came Down to Three Habits
+
+**Date:** 31 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Nine mistakes in one session came down to three habits. One was announcing work before it was finished, and another was testing the half you built while trusting the other half. The third was publishing a number before knowing what it would be if nothing were there. Each habit now has a safeguard. A control is now built in the step where a hazard is found, instead of being noted and forgotten.
+
+**Principle:** Build the control in the step where you find the hazard.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Search Skipped Files With One Zero Byte and Said Nothing
+
+**Date:** 13 to 29 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The search command skips any file with an invisible zero byte and doesn't say so. Only two files had one, both check scripts, so the note "nothing reads this field" was wrong. The note about such files held a zero byte itself. The byte is now written as a visible code, the earlier "nothing found" claims were run again, and one had been wrong.
+
+**Principle:** Rerun every nothing-found claim, starting with the note that states it.
+
+**Tags:** System, System, Learning
+
+---
+
+## Two Permissions That Together Could Mail Everyone
+
+**Date:** 15 to 21 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Agents get no permission to create emails or workflows in HubSpot. Combined with the right to edit contacts, an agent could write any text and mail the whole database. Setup happens once with a person watching, and sending runs alone, so permissions are sized to sending. The guard's tests also prove that four allowed calls really go out, because a guard that refuses everything passes every refusal test.
+
+**Principle:** Size agent permissions for the run nobody watches, and test that allowed calls still pass.
+
+**Tags:** System, System, Decision
+
+---
+
+## A Paraphrase Was Quoted as a Decision in Five Places
+
+**Date:** 15 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A sentence we quoted as a decision in five places turned out to be our own paraphrase. Our log also claimed that a guard existed in the code, and none ever did. When 21 agents reviewed one analysis, they confirmed four problems and invented two things, a file and a decision. Both were looked up before anyone quoted them. Every decision name is now checked in the owning repository before it is cited.
+
+**Principle:** Look up every decision name before you cite it, whoever wrote the quote.
+
+**Tags:** System, System, Failure
+
+---
+
+## Twelve Mistakes in One Session, Mostly Outdated Versions
+
+**Date:** 11 to 14 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Twelve mistakes in one session: checks caught seven within seconds, and five had no check. I found four of those five, and nearly all five came from an agent reading an outdated version of something. The most careful handover so far held three wrong claims, each about something its author never opened. Three cheap checks were proposed that day, though none was built that week.
+
+**Principle:** Add a check for the mistakes care misses, which are mostly outdated versions.
+
+**Tags:** System, System, Learning
+
+---
+
+## Hide the Surroundings of a Match, and Ask What a Green Check Saw
+
+**Date:** 12 to 14 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+While investigating the first alert, an agent printed the text around a hidden address and put a person's name into the log. Hide the surroundings too. Another check had been green all session over work it couldn't see, because that work's log had a different file name. The rule that kept raw logs out of git named one exact file, so a 1.5 MB second log slipped past. It is now a pattern.
+
+**Principle:** When a check passes, ask what it looked at.
+
+**Tags:** System, System, Failure
+
+---
+
+## Green Checks Missed Faults: Pages, Partial Runs, Unwired Checks
+
+**Date:** 11 to 14 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Four faults went live while all 17 content checks were green: pages nothing linked to, raw addresses as link text, a repeated sentence and a table that missed most entries. The checks read content files and none looked at a finished page. A new check reads the finished live pages and says "3 of 4 measured" when it can't measure something. Three checks that nothing ever ran now run on every pull request.
+
+**Principle:** Read the finished page, and find the line that runs a check before you rely on it.
+
+**Tags:** System, System, Failure
+
+---
+
+## Read Next Showed the Same Six Links on 37 of 48 Pages
+
+**Date:** 13 to 14 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Nearly all articles shared the same three topics, so only the date decided the links, and 35 articles never appeared. Three repairs were simulated first, once the simulation had reproduced the links of all 48 pages. Adding a topic reached 14 articles, changing the ranking up to 21, and replacing the topics 24. A check now fails if a new article can't appear in any list.
+
+**Principle:** Simulate each repair against the current state before choosing one.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Public Copy Said 116 Entries While the Site Showed 721
+
+**Date:** 13 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The public GitHub copy of the log said 116 entries while the site showed 721, with eight tracks missing. The copy was merged and not recreated, because a fresh copy would have deleted seven entries that only the copy holds. The check comparing site and copy had been green on a real gap, since the split had emptied the section it took its tracks from. It now finds tracks itself and fails if one is missing.
+
+**Principle:** Merge a copy that holds work the original lacks, and never regenerate it.
+
+**Tags:** System, System, Fix
+
+---
+
+## AI Visibility Tracked YouTube Mentions More Than Domain Rating
+
+**Date:** 11 to 13 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+In an Ahrefs study of 75,000 brands, visibility in AI answers went most closely with YouTube mentions (0.737) and far less with domain rating (0.266). That is a correlation and proves nothing about cause, so the site's structure is treated as upkeep. FAQ markup stays. For five sessions the plan had said to delete it, because Google dropped FAQ results, but a notice about one channel says nothing about the others.
+
+**Principle:** A notice about one channel says nothing about the others.
+
+**Tags:** System, System, Decision
+
+---
+
+## A Leak Check With 37 Tests That Never Prints What It Finds
+
+**Date:** 12 August 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+The check searches committed files and session records for customer ids and personal addresses, with 37 tests. It never prints what it finds, only the file, the line and the kind. Its first run gave 4,137 findings and none of the top ones was a leak, because a decimal number had been read as an id. Asked why, 250 of 260 findings were raw session logs, so we closed the source.
+
+**Principle:** The first run of a new check measures the check.
+
+**Tags:** System, System, Feature
+
+---
+
+## 326 Log Entries Approved in One Decision, With the Exception on Record
+
+**Date:** 11 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+The 326 log entries couldn't be approved one by one, so I approved the whole set in one decision. The rule of approving each item stays, and the exception is on record. A rule that is quietly skipped once stops being read. Release #18 had also lost its approval to a later push, because GitHub drops a review when new commits arrive. The order is now push everything, then ask for review.
+
+**Principle:** Record an exception to a rule as an exception, or the rule stops being read.
+
+**Tags:** System, System, Decision
+
+---
+
+## Screening 340 Log Entries: Sample for Whole, False Duplicates, Blind Test
+
+**Date:** 11 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A sample of 49 had been taken for the whole of 336. All 340 entries of three engineering logs were then read, with the sources pinned by fingerprint because one log grew while it was read. Of 32 entries marked duplicates, 19 were not. A blind test failed because all eight agents already knew the subject, so texts were scored old, new and unrelated instead.
+
+**Principle:** Say whether a research note covers a sample or the whole, and test blindness first.
+
+**Tags:** System, System, Learning
+
+---
+
 ## Eleven Corrections, and the Rule That Followed Them
 
 **Date:** 10 August 2026

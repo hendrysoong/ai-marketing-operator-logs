@@ -7,6 +7,258 @@ Cross-engine architecture decisions, audits, and workflow formalisation.
 
 ---
 
+## A Free Plan Stopped the Agents' Memory Saves After 30 Days
+
+**Date:** November to December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A nightly routine saves the day's decisions and lessons to Mem0 around 19:00, without personal data, for every agent to read. On 7 and 8 December the writes were refused, because the free plan needed my own model key after 30 days. Once I added the key, a test write read back identical and the pending summary caught up. Since 27 November the routine alerts on a failed save instead of claiming a full backup.
+
+**Principle:** Alert on a failed save, and never claim a backup you did not make.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Three-Site Stack Lost Its CMS on One Site So Far
+
+**Date:** September to December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+The published entry said hendry.ai, growthsetting and a third site run on the same stack of Neon, Payload and Vercel. On 17 December hendry.ai dropped its CMS and all its database code, and it now builds from files alone. The growthsetting site still runs the stack. A count on 16 September showed its CMS held one edited sentence, so its removal is planned and waits for my yes.
+
+**Principle:** Re-check a stack claim each time a site leaves the stack.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Removing the CMS: Unread Since August, Then Compared Page by Page
+
+**Date:** 9 August to 17 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+No page had read from the CMS since the move to files on 9 August, so removing it settled my question of update or remove. That took out 350 of 874 packages and about 23,000 lines, and the security check fell from 4 critical and 18 high problems to none. All 57 pages were compared with a build of the old code at three widths, and the live pages matched after the release.
+
+**Principle:** Prove a removal changed nothing by comparing every page before and after.
+
+**Tags:** System, System, Decision
+
+---
+
+## The Headless CMS and Its Publish Command Were Removed
+
+**Date:** 17 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+Three published entries described a headless CMS built in 30 sessions, the engines publishing into it, and one command, engine:publish, that sent an article to it as a draft. None of that exists now. Pull request 85 removed the CMS on 17 December, and the old publish command, the translation code and the CMS settings went with it. The 57 pages build from files in version control, Create-Compiler is retired, and there is no rollback to the CMS.
+
+**Principle:** When a build entry's subject is removed, say so where the entry was published.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Removing Each Guard Found Two Gaps in the Test
+
+**Date:** 12 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+A read-only door to a database has several guards: only a SELECT passes, every record must come back, and a daily call limit applies. To test the test, 14 copies of the tool were made, each with one guard removed. Removing each guard in turn showed two gaps in the test itself, before the tool's first use. The test now runs 99 checks and catches all 14 copies.
+
+**Principle:** Remove each guard in turn to see whether the test notices.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Claude Code Skipped AGENTS.md in Every Repository With a CLAUDE.md
+
+**Date:** November 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Claude Code reads the shared rules file AGENTS.md only when no CLAUDE.md exists in the folder or above it. Every repository had a CLAUDE.md and only one imported the shared file, so the shared rules never arrived. One import line fixes it. Five folder paths in rule files pointed to the wrong place. A hook now logs which instruction files really load, because a file existing does not prove it was read.
+
+**Principle:** A file that exists is not a file that loads, so log what loads.
+
+**Tags:** System, System, Learning
+
+---
+
+## Redesign Verification: Photograph, Compare, Ask What Went Missing
+
+**Date:** 3 to 23 November 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Before the redesign the live homepage, log directory and one article were photographed, because saved copies lose the typefaces. All automatic checks were green, yet comparing section by section found four defects. Asking what the old page showed that the new one did not found about 400 lost words, and 20 overview pages had lost 176 links. Each step was then compared with local builds of all 57 pages.
+
+**Principle:** Ask what the old page showed that the new one does not.
+
+**Tags:** System, System, Learning
+
+---
+
+## HubSpot's Own MCP Server Could Write, So Plugins Read the Live List
+
+**Date:** 25 September to 30 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+We wanted a read-only plugin, but HubSpot's own MCP server can create and edit records and draft emails. Its documentation does not say which tools only read. A Microsoft Copilot Cowork plugin is built by a script that reads the tool list from the live server, never by hand. Cowork also reads that list live, so leaving a tool out of the package does not block it. We build plugins in-house around the vendor's server.
+
+**Principle:** Read the live tool list, because the documentation may not say which tools can write.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Skill Cannot Hold a Sign-In
+
+**Date:** 9 to 30 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Research on Microsoft Copilot Cowork settled it: a skill is only instructions and can't hold a sign-in or reach a service. A plugin bundles the skill with a connector. Our first upload loaded the skill but no sign-in ever started, in three tries, and the skill looked for tool names Cowork does not use. The build script also deleted the only copy of the published version. We now commit a copy of everything we publish.
+
+**Principle:** A skill carries instructions only, so pair it with a connector and commit what you publish.
+
+**Tags:** System, System, Learning
+
+---
+
+## Installed Copies Freeze, So Content Is Fetched Live
+
+**Date:** August to October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Four writing packs were titled install while the rules said fetch live, and leftover zip files nearly got uploaded again. The four writing skills are now always fetched live. Only the setup and deck skills are still uploaded to Microsoft Copilot Studio. An installed plugin quoted at lunchtime a note added that morning. Its tool list, descriptions and bundled skill stay frozen until rebuilt, so release the server first and build the package second.
+
+**Principle:** Fetch content live, and release the server before you rebuild the package.
+
+**Tags:** System, System, Learning
+
+---
+
+## Microsoft Copilot Cowork Renumbered the Plugin While the Router Always Said 1.0
+
+**Date:** October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Microsoft Copilot Cowork renumbers uploads, so version 1.3.0 shows there as 3.0.0. The router skill is the only skill in every plugin version from 1.1.0 to 3.0.0. It reads version 1.0 in all of them, so a session cannot tell which version is loaded. An audit showed the plugin holds that one skill, and everything else comes live from the connector. We compare content.
+
+**Principle:** When a host renumbers your package, compare content.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Newsletter Builder Ships as a Skill File Pinned by Fingerprints
+
+**Date:** 2 October 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+The published entry said bundled context starts drifting. For code, that turned out to be wrong in practice. Pages appear in Microsoft Copilot Cowork only as files, and a small code file sent through the connector arrives as chat text that no program can read. A file inside a skill arrives unchanged and can be run. So the newsletter builder ships as a skill file pinned by fingerprints, and only its wording comes live from the connector.
+
+**Principle:** Ship code as a file inside a skill, and keep only the wording live.
+
+**Tags:** System, System, Decision
+
+---
+
+## The Repository Said Two Tools, the Live Server Had Five
+
+**Date:** 17 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The repository suggested the brand connector had two tools, but the live server had five. A check had also read a chat summary of a receipt instead of the stored file. Claims about the system are now checked against the live system and the thing itself. In Microsoft Copilot Cowork only the five tool descriptions reach the model.
+
+**Principle:** Check a claim against the live system and the thing itself.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Host Dropped the Connector's Standing Instructions
+
+**Date:** 16 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Microsoft Copilot Cowork treats everything a connector sends as information to weigh. It drops the connector's standing instructions, loads tool descriptions late, and follows served rules only by choice. A small installed skill fixed it that evening. It holds no facts, only the rule to ask the connector first. Only a skill's short description is always in view, so the rule that decides whether it runs must sit there.
+
+**Principle:** Put the rule that must hold before step one in the skill's short description.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Brand Connector Became a Plugin for Microsoft Copilot Cowork
+
+**Date:** 16 September 2026
+**Type:** Release
+**Generation:** SYSTEM
+
+On 16 September the connector became a plugin for Microsoft Copilot Cowork: a manifest, two icons and a tool list generated from the live server. It holds no facts, only a pointer, so its content cannot go stale. A build plan from an outside author said the connector had no tools yet, though they had been live since June. Reading the code first turned the project into packaging only. It was installed for me alone at first.
+
+**Principle:** Read the code before you plan the build.
+
+**Tags:** System, System, Release
+
+---
+
+## A CMS Held One Edited Sentence; a Copy Would Lose 83 Files
+
+**Date:** 14 to 16 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A count of growthsetting's database showed 76 tables holding 43 rows. 110 of the 111 homepage texts equal the defaults in the code, and one sentence was ever edited. Two methods, live page to database and live page back to code, gave one answer. The CMS goes, so both founders' agents can change the site by pull request. The folder also held 83 files Git didn't know, so the move became a rename.
+
+**Principle:** Count what a system holds before deciding how to move or remove it.
+
+**Tags:** System, System, Learning
+
+---
+
+## An Always-On Mac Mini Runs Every Recorded Model Call
+
+**Date:** 27 August to 14 September 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+The laptop can't judge for hours while I work on it, so an always-on Mac mini (M4 Pro, 48 GB) now runs every recorded model call of the benchmark. The same judge took 35.5 seconds a call on the laptop and 5.7 on the mini. Only the mini writes results. If it can't be reached the work waits, because switching to the laptop would change the measurement.
+
+**Principle:** Run every recorded measurement on one machine, and wait if it is unreachable.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Splitting the Log Page Let AI Tools See Every Section
+
+**Date:** 11 to 13 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+An AI tool fetched the 1.24 MB log page, stopped partway and reported three sections missing. The log became seven pages and the main page shrank to 351 KB, with 352 entries moved and 43 kept. Pages are split by where a fault arose, such as measuring, and not by month. The date script stopped at 79 of 722 entries it couldn't read instead of skipping them, so the gap was seen.
+
+**Principle:** Split a long page by topic so tools can read it, and make scripts stop on what they cannot parse.
+
+**Tags:** System, System, Decision
+
+---
+
 ## Graph Engineering Goes in the Metadata, the Runtime Stays Cited
 
 **Date:** 25 July 2026

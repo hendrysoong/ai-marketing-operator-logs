@@ -7,6 +7,202 @@ Content generation engine with 3-tier validation (Pattern, Structural, Semantic)
 
 ---
 
+## Instructions Said Code Is Format 8; the Checker Knew It Is 16
+
+**Date:** August to December 2026
+**Type:** Fix
+**Generation:** GEN 3
+
+Three rule files told the writing engine that code is text format 8, which is underline, while the checker had the right 16. The error dated from 6 April and left 21 code words underlined on two guides. Nothing compared the two. Eight agents reviewing the engines in August had found the checks sound and the written instructions stale in four places that matter.
+
+**Principle:** Compare written instructions with the checker, because nothing else will notice they drifted.
+
+**Tags:** Gen 3, Create-Articles, Fix
+
+---
+
+## The Create Compiler Is Retired and the CMS Is Gone
+
+**Date:** 17 December 2026
+**Type:** Architecture
+**Generation:** GEN 3
+
+The published entry described the compiler as a validator with 22 field-based checks, fed by a headless CMS through its API. That is no longer true. The Create Compiler is retired and the CMS removed. The move from the CMS to files is final. The switch that could bring the CMS back is gone, and a check fails if page code ever imports it again. The last version that still has it is commit ded2043.
+
+**Principle:** Retire the switch with the system, and let a check fail if it returns.
+
+**Tags:** Gen 3, Create-Articles, Architecture
+
+---
+
+## The Owner Saw Dark and Still, Visitors Saw Light and Moving
+
+**Date:** November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+The notes said dark was the default, but the live site opens light for every first visitor, and I had judged the new designs in dark only. My Mac also reduces motion, so I never saw the homepage loop moving without end. It broke the design system's own rule and the five-second limit in the web accessibility standard. Every step is now checked in both themes, and motion stops after 4.5 seconds.
+
+**Principle:** Check what visitors get, because your own machine shows something else.
+
+**Tags:** Gen 3, Create-Articles, Learning
+
+---
+
+## Design Calls: Fix the Idea First and Keep the Rust Faint
+
+**Date:** August to November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+Four rounds of polish went into an animated 3D picture of the framework, and each still looked flat. I asked how it was a closed loop, and it had been drawn as a grid. Three times I asked for more impact and got a careful version, so the ambitious version now comes first. I also chose a much fainter rust, 4 percent against Claude's 8, so small rust text reads on it.
+
+**Principle:** Check the idea before the polish, and show the ambitious version first.
+
+**Tags:** Gen 3, Create-Articles, Learning
+
+---
+
+## 3,742 Lines Counted on 57 Pages Became 11
+
+**Date:** November 2026
+**Type:** Decision
+**Generation:** GEN 3
+
+I said lines in boxes, borders and dividers look AI generated. A script opened all 57 English pages at desktop and phone size and counted every line in the reading area: 3,742. They were taken out, leaving 11. Space, type and a faint tint now separate things, and a check fails if a line comes back. An audit's claim of nine figure title styles was really three, because it had counted labels inside the figures.
+
+**Principle:** Count the thing the claim names, and let a check fail if it returns.
+
+**Tags:** Gen 3, Create-Articles, Decision
+
+---
+
+## All 57 Pages Moved to One Design, Each Step Behind a Switch
+
+**Date:** November 2026
+**Type:** Feature
+**Generation:** GEN 3
+
+The pages of hendry.ai moved to one design in five steps: rules, homepage, frame, directories and articles. Each step was one pull request on my word, tried behind a switch on the real page, and the old design stays a setting away. Filling in the mock-ups once erased the other versions, so alternatives now get their own file. The new homepage counts its numbers from the site's content, and a check fails if they drift.
+
+**Principle:** Move a site in steps behind switches, so the old design stays one setting away.
+
+**Tags:** Gen 3, Create-Articles, Feature
+
+---
+
+## Nine Days After the New Voice, Claude's Apps Wrote the Old One
+
+**Date:** 25 November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+Nine days after the new voice became the rule, Claude's apps still wrote in the old one. The voice skill in my Claude settings was at version 7.0.8 while the master copy was 8.0.0, and nothing warned anyone. An older skill had also written sentences of 28 words, against 11 in the published log. A rule change now counts as done only when every copy agents load has changed, and sentences cap at 30 words.
+
+**Principle:** A rule change is finished only when every copy agents load has changed.
+
+**Tags:** Gen 3, Create-Articles, Learning
+
+---
+
+## A Speech-Based Voice Guide Beat the Old Rules in Blind Rounds
+
+**Date:** 10 to 16 November 2026
+**Type:** Decision
+**Generation:** GEN 3
+
+A guide written from my unscripted videos beat the old written rules. In round 1, two writers rewrote four sections from one brief, and I preferred the new guide twice and the old one once, with a tie. A rough count had said the new guide had the fewest opposite lines. It was backwards: 3 in the live text, 1 in the old rules, 6 in the new guide. A local checker now fails drafts on opposite lines and stock phrases.
+
+**Principle:** Trust the reader's ear over a rough count, and write the checker after.
+
+**Tags:** Gen 3, Create-Articles, Decision
+
+---
+
+## Working Files Mistaken for Originals Would Have Deleted 231 Live Items
+
+**Date:** 29 to 30 August 2026
+**Type:** Failure
+**Generation:** GEN 3
+
+The engines keep a working file for each article, and agents treated it as the original. Publishing 10 of 12 again would have deleted live text, 231 items on the framework page alone, and the tool would have reported success. Two tools now protect live pages. One refuses any publication that would remove something live. The other rebuilds the working file from the live page and proves it by turning it back into the same page.
+
+**Principle:** Rebuild working files from the live page, and refuse any write that removes live content.
+
+**Tags:** Gen 3, Create-Articles, Failure
+
+---
+
+## A Rule With Every Article Exempt Checked Nothing
+
+**Date:** 11 to 29 August 2026
+**Type:** Fix
+**Generation:** GEN 3
+
+The rule that each section opens with a direct answer had been checked since 8 August, yet it held no article, because every existing one was exempt. All 48 published articles now open each section with an answer of 100 to 150 words, 266 sections in all. The first attempt repeated 45% of the paragraph below it. In the second, 27 of 233 openings were rejected. Every number must now be quoted from the source.
+
+**Principle:** A check that exempts everything protects nothing, so count what it actually holds.
+
+**Tags:** Gen 3, Create-Articles, Fix
+
+---
+
+## One Script Made 28 of the Site's 72 Banned Dashes
+
+**Date:** August 2026
+**Type:** Fix
+**Generation:** GEN 3
+
+The voice guide bans long dashes, and the site had 72 in 11 of 48 articles. 28 came from the one script that builds the framework page's status table, and fixing its template took the site to 43. A fresh count then found 60 in 17 articles, because nobody had defined what counts. A search pattern for one banned sentence shape hit 42 honest uses, so no voice check was built.
+
+**Principle:** Count what ships, and define what counts before trusting a clean-up list.
+
+**Tags:** Gen 3, Create-Articles, Fix
+
+---
+
+## Five Lost Checks Came Back as Code, With a Read-Back Publisher
+
+**Date:** August 2026
+**Type:** Fix
+**Generation:** GEN 3
+
+Five article checks were lost when the old AI-run checking step was retired on 2 July, so an article with placeholder images would have passed. They returned as code in validator 1.4.0. The link checker, which can block a publication, now has 22 tests that run offline. A publishing tool writes an article, reads it back, compares every field, and twice refused to publish half an article.
+
+**Principle:** When you retire a step, list what it checked and move each check somewhere.
+
+**Tags:** Gen 3, Create-Articles, Fix
+
+---
+
+## Article Engine 8.3.1 Publishes by Writing Files and Reading Them Back
+
+**Date:** 27 August 2026
+**Type:** Architecture
+**Generation:** GEN 3
+
+The published entry said the article engine publishes headless CMS JSON payloads through an SDK. Version 8.3.1 of 27 August describes publishing as writing files, reading them back and proposing the change. The old route through the database stayed only as a fallback. On 17 December the CMS was removed altogether.
+
+**Principle:** Describe publishing as it is now, and read it back to prove it.
+
+**Tags:** Gen 3, Create-Articles, Architecture
+
+---
+
+## Seven Older Pages Had Never Worked on Phones
+
+**Date:** 11 August 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+Seven older diagram pages had phone layouts that never worked, because each lacked the one line that tells a phone to use its own width. Their phone rules looked right in the code and never fired. In a new diagram, a status label stretched to 840 pixels and squeezed a column to nothing, and a look at the screenshot passed it. Layouts are now measured inside the page on a small screen, by a script.
+
+**Principle:** Measure a layout on a small screen by script, because code and images mislead.
+
+**Tags:** Gen 3, Create-Articles, Learning
+
+---
+
 ## 17 Executable, 58 Declared, One Rule Retired
 
 **Date:** 7 August 2026

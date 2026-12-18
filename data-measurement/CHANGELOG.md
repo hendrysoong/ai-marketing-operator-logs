@@ -7,6 +7,258 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## Daily Pulls Said Could Not Run, and Days Were Still Lost
+
+**Date:** August to December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A daily web check keeps could not run apart from pass. Of 54 runs since 26 October, 43 passed, 11 could not run and none failed. That honesty did not save the data. The source keeps only three days, so a laptop with no internet for four days lost about two days of visits. One retry would probably have saved another day, and the script still has none.
+
+**Principle:** Separating could not run from pass tells the truth but does not recover the data.
+
+**Tags:** System, System, Failure
+
+---
+
+## Three Meeting Counts in One Day Counted Three Different Things
+
+**Date:** 11 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Three meeting counts reached me in one day, and they differed. One counted meetings, one probably people, one companies, and meetings logged late looked like follow-up. Nobody had stated the unit. Meetings are now counted by start time, with the unit written next to every number, so that two counts can be compared at all.
+
+**Principle:** Write the unit next to every count, or two numbers cannot be compared.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Local Model Test With Verdict Rules Fixed in Advance
+
+**Date:** 2 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+A test asks whether local models can do six of my agents' jobs as well as a strong cloud model. It uses about 40 hand-labelled items per job. The verdict rules were fixed first: local is fine within 3 points of the best cloud model, and cloud stays if local is more than 10 points behind. Run 1 used four local models. On the ranking job the best scored 0.96 against 0.41 for chance.
+
+**Principle:** Fix the verdict rules before the first run, then read the scores.
+
+**Tags:** System, System, Decision
+
+---
+
+## Stored and Typed Counts Went Stale: 39 Wrong Word Counts
+
+**Date:** 11 August to 23 November 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Of 56 published pages, 39 stored a word count and none was right. The skills page said 872 words and had 3,666. Word counts are now computed from the text at every build, the 45 stored numbers were deleted, and a check fails if a file stores one. Overview pages had said 37 articles with 44 live, and old totals sat inside pictures. A matching number does not prove the method.
+
+**Principle:** Compute a count at build time, and fail the build if a file stores one.
+
+**Tags:** System, System, Fix
+
+---
+
+## Five Identical Runs Catch a One-in-Ten Flip 41 Percent
+
+**Date:** 9 to 11 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Five identical runs prove little. They catch an answer that flips one time in ten only 41 percent of the time, and twenty runs catch it 88 percent. Identical requests did get different answers in 7 of 34 scenarios. Requests worded like a rule's own title were answered 27 of 27, plain ones only 17 of 57. A tool that takes facts instead of a sentence gave the same answer in 25 of 25 runs.
+
+**Principle:** Run a test twenty times before trusting that an answer does not flip.
+
+**Tags:** System, System, Learning
+
+---
+
+## Tags Set After the First Email Left Registrations Untraceable
+
+**Date:** 6 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Airmeet, the webinar tool, records only campaign tags that were set up before the first email went out. None of August's untagged registrations could be traced to a source afterwards. The next send attached lists that already existed in the email system, because importing a new list, as in August, is slower.
+
+**Principle:** Set campaign tags before the first email, because the webinar tool records only those.
+
+**Tags:** System, System, Learning
+
+---
+
+## Nearly All Logged Calls Were Automated Emails
+
+**Date:** 12 August to 1 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The obvious call field had been filled by an automation, so nearly every task marked "call" was an email. It said almost everyone in one group had been called, and the real share was about a quarter. Calls now come from one system field. Later checks found the same pattern: last-activity dates mostly measured one integration user, and two fields that looked like proof were defaults. A zero only covers the fields you pulled.
+
+**Principle:** Before trusting a CRM field as evidence, find out what writes to it.
+
+**Tags:** System, System, Learning
+
+---
+
+## Summing Product Lines Counted Every Earlier Contract Again
+
+**Date:** 15 to 29 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Adding up a customer's active product lines counted every past renewal again. For one customer the total came to more than seven times the current contract. The latest won deal is now the measure. Contracts marked Active could carry an end date that had passed, and deleted deals sat in the warehouse unmarked. Every record must now be proven to exist before it counts.
+
+**Principle:** Measure from the latest record, and prove every record still exists.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Count of 50 Was Only the Page Size
+
+**Date:** 11 to 27 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A first pull of one month's records returned exactly 50 rows. 50 was the page size, and the real number was far larger. A result as long as the page counts as cut off until the total says otherwise. Other counters misled the same way. A vendor's credit balance made a paid call look free, and in a spreadsheet a zero meant none or an account nobody could look up.
+
+**Principle:** Read what a number counts before you trust it, and treat a page-sized result as cut off.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Scanner Clicked Every Link, So Clicks Told Us Nothing
+
+**Date:** 13 to 27 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Five footer links had almost the same number of clicks, which no human does. A security scanner opens every link and made up a large share of one list's clickers. Opens could not be exported at all, so they were recovered from the change in a lifetime score between two snapshots, within 0.3 percent of the vendor's totals.
+
+**Principle:** When counts look too even, suspect a machine and look for another route to the figure.
+
+**Tags:** System, System, Learning
+
+---
+
+## Results Were Requested for an Email That Was Never Sent
+
+**Date:** 13 to 25 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Asked for the results of a second email, an agent first showed it had not been sent. It used the date, the tags on new sign-ups and the email tool's own export. Later a third send was missing from that export while both published pages still said two, and every check passed. Counts in the text now come from the same data as the table, and the build fails if they disagree.
+
+**Principle:** If a request assumes something happened, look for the trace it would leave.
+
+**Tags:** System, System, Learning
+
+---
+
+## A First Email Cannot Be Compared With Finished Campaigns
+
+**Date:** 12 to 24 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Past campaigns had used several emails and this one used one. Comparing seven days against one day measured the age, and a significance test on different ages only measures the age. A table of 17 past campaigns on their first day replaced an attempt that matched 4 of 12. It first showed a rate several times too high, because two emails' sign-ups were divided by one send, and was caught because it looked too good.
+
+**Principle:** Compare at equal age, and doubt a number that flatters you.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Reported 8 of 16 Was Lines 28 to 43
+
+**Date:** 23 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A neighbouring repository reported a fault in "8 of 16" emails. The 16 were simply lines 28 to 43 of a file, which is a slice and not a sample. Our own recount first made the mirror mistake. The script now prints every possible base side by side. The finding survived the correction, which is how a wrong base hides inside a true result.
+
+**Principle:** Print every possible base next to a rate before quoting it.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Email Tool Dropped Bounced Addresses Without Telling Us
+
+**Date:** 11 to 19 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The email tool drops dead addresses from the next send by itself. Hard bounces fell sharply between one send and the next, and no address that bounced in the first email bounced again. The list still looked the same size, so the clean-up was invisible. Results are now counted against delivered emails, and exports are pulled the day after a send, once counts settle.
+
+**Principle:** A list's size is not the number of people reached, so count against delivered mail.
+
+**Tags:** System, System, Learning
+
+---
+
+## An English Word List Found Zero Investor-Relations Addresses
+
+**Date:** 17 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+An audit reported zero investor-relations addresses among thousands of company domains. There was one, and it was in Portuguese. The word list was English only, run over data in several languages, so the zero only covered English. A zero is only as good as the words you searched for.
+
+**Principle:** Name the language and the word list behind every zero you report.
+
+**Tags:** System, System, Learning
+
+---
+
+## Rerunning the Report Would Have Erased the Reason for the Fix
+
+**Date:** 11 to 16 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Another project fixed a rule because of our dated report. Running the report again would have shown zero errors and erased the reason, so the old version was put back. A correction note that quoted our old mistake from live data changed from 5 to 4 when the rule changed. Old claims are now typed in, and old values stay visible beside new ones.
+
+**Principle:** Type in the record of a mistake, so fixing the rule cannot erase it.
+
+**Tags:** System, System, Decision
+
+---
+
+## All 581 Tests Were Green Because One Tested the Old Rule
+
+**Date:** 11 to 13 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Two outputs ignored a priority rule set the same day they were shown. All 581 tests passed, because one still tested the old rule. A check of ours compared typed numbers with other typed numbers, which proves the sums add up and nothing about the data. A review of a 79-test module found seven faults.
+
+**Principle:** Test the rule you changed today, and check against data rather than other typed numbers.
+
+**Tags:** System, System, Failure
+
+---
+
+## Two Lists Matched in Size Yet Held Thousands of Different People
+
+**Date:** 11 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Our copy of the webinar master list matched the real one to within 0.3 percent in size. Yet thousands of people were only on the real one and thousands only on ours. Thousands more on the new lists were missing from the old one, and they were not recent arrivals. Between 23 and 46 percent of every year since 2021 was missing. Two equal totals prove nothing.
+
+**Principle:** Compare the members of two lists in both directions, never the totals.
+
+**Tags:** System, System, Learning
+
+---
+
 ## Three Defensible Answers to One Question About Missing Keys
 
 **Date:** 10 August 2026

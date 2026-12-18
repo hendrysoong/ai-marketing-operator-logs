@@ -7,6 +7,342 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## A Failed Command Was Read as Nothing Found Three Times
+
+**Date:** August to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+In one session a failed command was read as nothing found three times, and one tool reported missing stood in 50 files. Earlier, a file pattern had skipped subfolders, so a count came out one short. In December Claude told me no address for my lead agent was on record, because it had searched its own files and skipped the mail connector. A zero now counts only if the call succeeded.
+
+**Principle:** Trust a zero only when the call succeeded and searched the right place.
+
+**Tags:** System, System, Learning
+
+---
+
+## Reply Rules and Scripts Misread Automatic and Human Mail
+
+**Date:** October to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Automatic replies had counted as replies, so a reply had to come at least five minutes after the email. Later our two-minute rule called a person's 41-word answer automatic. A script cut each email at a line starting with "On", taking it for a quoted reply. Subject lines did not show which emails were calendar notices. So every inbound email was read one by one, and the check refuses to run while one is unread.
+
+**Principle:** Judge a reply by its body, since timing rules and subject lines misread both ways.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Status Field Said Not Started After the Work Was Done
+
+**Date:** December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A status field nobody updated said the work had not begun, although the activity record showed it was done. Two other items counted as done only because their date had passed. A script now compares two live reads record by record. Changes made by the clock get their own label, and counts come from the activity record.
+
+**Principle:** Count progress from the activity record, because a status field only says what someone typed.
+
+**Tags:** System, System, Learning
+
+---
+
+## An Independent Checker Was Right Four Times and Wrong Twice
+
+**Date:** October to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A separate checking program refused a workbook four times, each for a real fault, such as a group counted twice. Twice the checker itself was wrong. The hosted page's own check never gave a verdict in four tries, so the data behind it was checked by a separate program instead. Another checker broke on its second run, because its search for input files also matched its own output.
+
+**Principle:** Run a generator twice before you report its figures.
+
+**Tags:** System, System, Learning
+
+---
+
+## Rules Need Must-Block Tests and a List of Their Gaps
+
+**Date:** August to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A typing error switched a new check off while every should-only-warn test passed. Only sentences that must still be blocked showed it was dead. Approved wording now has to pass a rule before the rule may block. The draft checker also lists what it does not check. Until then a green result had looked complete.
+
+**Principle:** Test a loosened rule with sentences that must still block, and list what the checker skips.
+
+**Tags:** System, System, Learning
+
+---
+
+## Renaming Would Have Switched Two Checks Off Silently
+
+**Date:** 17 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A planned rename in the approved facts would have silently switched two checks off, because both looked for the old names and would have passed every draft. Two failing tests in a trial copy gave it away. The checks now read the names from the approved facts. In the rebuild, approved wording also got lost between two modules while every unit test passed, so a test from end to end now guards it.
+
+**Principle:** A rename can disable a check silently, so test the whole path from facts to verdict.
+
+**Tags:** System, System, Learning
+
+---
+
+## Checking Another AI's CRM Answers Claim by Claim
+
+**Date:** 11 to 15 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+In a blind test two Microsoft Copilot assistants got the same question, with our counts hidden as the answer key. One put a right number under a wrong label. Microsoft Copilot Cowork's report on a follow-up became 182 claims, each checked by two routes into the CRM. Of those, 76 were confirmed, 30 contradicted, 29 partly right, 42 not checkable and 5 open. A claim not word for word in its text stops the run.
+
+**Principle:** Split another AI's answer into single claims and judge each against your own reads.
+
+**Tags:** System, System, Learning
+
+---
+
+## Checks Reported Success Without Seeing What They Claimed to Test
+
+**Date:** August to October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Checks went green for the wrong reason. One crashed before its first finding, one read the exit code of the wrong program, and one swallowed an error and counted it as a pass. A phrase checker said clean on a page that was not on its list. Each check must now fail on a known bad case, and absence is proved on the rendered page.
+
+**Principle:** Ask what a check would say if the thing it tests were missing.
+
+**Tags:** System, System, Learning
+
+---
+
+## The First Sign-Up Check Flagged Present People as Missing
+
+**Date:** 21 to 23 October 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+One command, given the date, matches every sign-up to Salesforce. The first version flagged 32 sign-ups as missing, but 28 were there. A second program, written separately and searching wider, caught it before the file went anywhere. When two records were created on the same day, different runs picked different ones for the same person. The order of choice is now fixed, and two runs give identical files.
+
+**Principle:** Let a separately written second program check the first, and fix the tie-break order.
+
+**Tags:** System, System, Fix
+
+---
+
+## Generation Never Blocks and Consent Has Limits
+
+**Date:** August to September 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+I ruled that the document always ships. A claim the approved facts cannot support becomes a marked gap, a line labelled as the user's own, or goes to someone who can clear it. A receipt labels every factual line by its source, and eleven points were tested live before and after. Three kinds of claim stay refused whatever the user accepts, because the person accepting the risk is not the one exposed.
+
+**Principle:** Consent fails when the person accepting the risk is not the person exposed to it.
+
+**Tags:** System, System, Decision
+
+---
+
+## Our Summariser Kept Dropping the Limits That Mattered
+
+**Date:** August to September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The summariser of the approved facts kept 50 of 1,486 characters of one note and dropped a refresh rule standing since July. It took three repairs. On the third, all 29 dropped sentences were read, and 15 of them should have stayed. Words that say a person disputes a claim now count as limits. The draft checker also warns when a rewording drops a word such as average.
+
+**Principle:** A short version may drop an example, never a limit, so read the dropped sentences.
+
+**Tags:** System, System, Failure
+
+---
+
+## A New Rule Reached Two of Seven Texts
+
+**Date:** August to September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A rule change landed in two of the seven texts that state it, and the text every assistant reads first still said the opposite. Four generated writing packs kept the old rule, so the fix went into the generator. Two files were exempt from the punctuation scan, and behind one of them a banned mark had just slipped in. Searching everywhere for the old wording must now return zero hits.
+
+**Principle:** After a ruling, search every text for the old wording and accept only zero hits.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Script Returned Old Data Under a New Date and Called It Valid
+
+**Date:** 19 to 28 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+For a new date, a report script returned August's export under the new date and called it valid, because it checked the label and not the event. Asked what breaks next time, 20 agents found it. It now compares the real start date and stops. The date also stood in four files while the instructions named three. A made-up export had found four bugs five days early.
+
+**Principle:** Check the thing itself, and test on a made-up export first.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Wrong Certification Claim Passed as a Warning
+
+**Date:** August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The first draft checker blocked only false figures, so for about half an hour a wrong certification claim came back as a warning. I had said what a user may override, and it was coded as severity, an answer to a different question. A second check blocked 5 of 8 ordinary user sentences, since earlier tests had used only our own. Both are now measured on user sentences.
+
+**Principle:** Name the question a ruling answered before coding it, then measure on real user sentences.
+
+**Tags:** System, System, Failure
+
+---
+
+## Every Check Passed While the Page Was Wrong
+
+**Date:** 13 to 27 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A company page said 12 days to go when it was 8, because the date it counted from was typed into the program. Every check had passed, since they looked at form: length, punctuation, emoji. An edit that cut a master page to a quarter of its length also passed. Every number in a sentence is now filled in by the program or compared with it.
+
+**Principle:** A check of form cannot tell whether a number is right.
+
+**Tags:** System, System, Failure
+
+---
+
+## An Audit Found a Paragraph Saying 280 That Added to 34
+
+**Date:** 11 to 27 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+An audit by 177 agents assumed nothing in a report was right. The worst error was live. A paragraph said its groups add up to 280, but they added up to 34. It had passed 18 build checks, 110 independent checks and a first round of agents. A reader adding up its numbers found it. Builds now refuse a document whose parts don't add up to its total.
+
+**Principle:** Plan time to read the finished page the way its audience will.
+
+**Tags:** System, System, Learning
+
+---
+
+## One Master Page, Cut by Program for Three Readers
+
+**Date:** 11 to 27 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+A report on a send feeds three readers from one master page. The shorter versions are cut by program, so they cannot drift, and a number that needs a paragraph of warnings stays off the wider page. Names stay off pages that get forwarded. The page shows reference numbers, a separate file holds the names, and the build fails if a name reaches the page. Status and warnings are printed on the page itself.
+
+**Principle:** Cut every shared version from one master by program, and fail the build on a leak.
+
+**Tags:** System, System, Decision
+
+---
+
+## A Page May Claim Only What Its Inputs Can Test
+
+**Date:** 12 to 26 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+An attendance section stayed empty, as if the platform had no data. The script looked for nine field names typed from memory and matched none of the rows. Another page gave records a label that its script could not test, because it never read the source the label described. Most of those labels were wrong when checked.
+
+**Principle:** A page may claim only what its inputs can test.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Booking Tool's Raw List Overcounted Meetings Wildly
+
+**Date:** 25 to 26 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A report ended at attendance because the booking tool was not connected, and it was not even listed as missing. A script then followed each person from invitation through registration, attendance and question to booking. Calendly's raw list overcounted wildly, so only a booking made on the link shown after the session counts. A report that stops at a stand-in has to say so and name who can close the gap.
+
+**Principle:** A report that stops at a stand-in must say so and name who can close the gap.
+
+**Tags:** System, System, Learning
+
+---
+
+## Every Limit Now Says Whether Someone Chose It or Measured It
+
+**Date:** 24 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A length limit of 294 characters was labelled measured, but the median of 16 sent emails was 346. The limit stayed, because the long emails were the error it should catch. Only the label changed, and the rule is locked across the repository. Every limit now says whether someone chose it or measured it.
+
+**Principle:** Label every limit as chosen or measured, so nobody mistakes a rule for a finding.
+
+**Tags:** System, System, Learning
+
+---
+
+## Reviewers Missed What a One-Line Attack Found in the Workbook
+
+**Date:** 18 to 19 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A program-built workbook passed 37 checks. A reviewing agent beat them in one line: open the right file, throw its rows away, and a wrong workbook still passed all 37. The checks proved only that a file was opened. About a third could never fail. Five focused reviewers also missed that the workbook answered one of two questions. One reviewer who asked what nobody had checked saw it at once.
+
+**Principle:** Ask what nobody has checked yet, and try to break your own check in one line.
+
+**Tags:** System, System, Failure
+
+---
+
+## The Sending Tool's Own Exports Contradicted Our Workbook
+
+**Date:** 18 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A hand-built workbook listed people as sent. The email tool's own exports showed 31 of them had never been emailed, and 12 of those were marked sent and delivered. The CRM had never held that fact, so no care with CRM data could have got it right. Two exports of one send also had similar names and counted different things. A bounce test told them apart.
+
+**Principle:** A file name is a claim, so test what a file counts before you use it.
+
+**Tags:** System, System, Failure
+
+---
+
+## Seventeen Agents Tried to Disprove 16 Claims and 4 Fell
+
+**Date:** 13 to 18 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+No figure leaves the repository until two agents with different briefs have tried to refute it. In one round 4 of 16 main claims fell, none through a calculation error. A hostile second pass corrected 14 of 36 verdicts. Five of our own claims were withdrawn in one day, and every one was found by an agent told to refute. None came from an automatic check.
+
+**Principle:** Ask agents to refute a figure before it leaves, and compare named findings, never counts.
+
+**Tags:** System, System, Learning
+
+---
+
+## Four Times in One Day the Agent Named an Unmeasured Cause
+
+**Date:** 13 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+On 13 August the agent four times named a cause it had not measured, three of them about what a reader sees. The next day my agents and I built an argument on a decision whose name did not exist, although the quote itself was right. Now the agent opens the page or the code before it says what they show, and checks a decision's name in the owning repository before citing it.
+
+**Principle:** Name a cause only after you have opened the page or code.
+
+**Tags:** System, System, Learning
+
+---
+
 ## Perfect In Place, Broken In The Inbox
 
 **Date:** 10 August 2026

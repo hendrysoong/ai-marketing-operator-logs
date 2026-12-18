@@ -7,6 +7,580 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## A Stream Registry Says Who Owns Which Crew Stream
+
+**Date:** November to December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+A written crew map began on 7 November with a seven-strand checkpoint. On 13 December it was replaced by a stream registry, v1, then v2 and v2.1 the same evening. Folders moved by stream, with links left at the old paths and a backup first. A second file records the crew's tools, routines, approvals and spending caps. Only the owner writes in a stream's folder.
+
+**Principle:** Write down who owns each stream, and let only the owner write there.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Two Agents Passing Work Needed a Gate Before the Send
+
+**Date:** November to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+My lead agent hands checked findings to a second agent, which writes the messages, and a listener turns its replies into proposals for me. In one week in November stale checks, wrong wording and repeats all got through, and an automatic footer went out on 3 messages. The fix was a pre-send gate between the two agents. Since 14 December my lead agent runs one of the checks itself.
+
+**Principle:** When two agents hand work on, put a gate between them before the send.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Red Health Check Told No One for Six Weeks
+
+**Date:** 4 November to 17 December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A scheduled collector job stopped working, and its health check stayed red through 172 recorded failures in a row without telling anyone. We found it after six weeks. The lesson from August, that a check needs an alarm, had been written down and never acted on. Another check had called a job down for 68 hours when it had never been installed, because it could not tell never started from stopped.
+
+**Principle:** Give every health check an alarm, and make it tell never started from stopped.
+
+**Tags:** System, System, Failure
+
+---
+
+## Work Left in Temporary Folders or on One Laptop Was Lost
+
+**Date:** 26 November to 17 December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A test script, an audit's files and a whole blind test vanished from temporary folders, and 62 commits sat on one laptop for a week. The files most at risk sit on a shared cloud computer that is rebuilt from time to time, where only one folder survives. Sessions now copy their results into the project before closing, and push before anything else.
+
+**Principle:** Copy results into the project and push before you close a session.
+
+**Tags:** System, System, Failure
+
+---
+
+## Agents Push Branches and Claude's App Opens the Pull Request
+
+**Date:** 26 November to 17 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+An agent pushes a branch, Claude and independent readers check every changed line, Claude's GitHub App opens the pull request, and I merge. It began when the first pull request came out under my name and the check refused it. The agent asked for its own GitHub account and token. I chose the App route, with no new account and no standing key. By 17 December 22 of 23 pull requests had merged.
+
+**Principle:** Let the agent push, let a separate identity open the request, and let the owner merge.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Prompts and a Small First Test Bring a New Agent Into the Library
+
+**Date:** 26 November to 17 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+Each of three agents got a prompt with one small first test and clear reasons to stop. Microsoft Copilot Cowork can't reach GitHub, so its prompt carries all the rules and the template, and it writes a file that I carry to an intake folder. Its first test was paused until 1 December, and by 17 December the folder was still empty. A names check prints only file and line.
+
+**Principle:** Give an agent without GitHub the full rules in its prompt and a folder to hand work in.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Reminders Fire on Time but a New Chat Is Easy to Miss
+
+**Date:** 9 November to 17 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+On a set morning a fresh Claude session repeats where things stand and asks me one question. The first ran on time on 26 November, about a design tool's subscription, and two weeks later nobody had opened it, so the renewal date passed without an answer. The second ran on 1 December and its task isn't done either. A third is set for 15 January 2027.
+
+**Principle:** A reminder that lands in a new chat needs a second route to the owner.
+
+**Tags:** System, System, Feature
+
+---
+
+## Langfuse on the Mac Mini Receives Run Summaries Without Personal Data
+
+**Date:** 2 to 17 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+Each run's log becomes a short summary without personal data and goes to a self-hosted Langfuse on the Mac mini. Running it locally is free, about 5 GB and seven services. A routine flushes the queue each evening at 19:20. The flush failed at the bundle step from 13 December with the queue intact, so a malformed file is now set aside. On 17 December 13 of 13 observations arrived.
+
+**Principle:** Set aside a malformed summary so one bad file never blocks the flush.
+
+**Tags:** System, System, Feature
+
+---
+
+## One Record of All Work Showed Duplicates, Gaps and No Usage Counts
+
+**Date:** 26 October to 17 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Twenty read-only readers each took one group of repositories, transcripts or old folders. One session merged their reports and checked about 70 key claims at the source, and a script tests every cited file, line number and commit. About 5 percent of the lines, 214 of 4,075, told an event another reader had already told. 29 of 171 sessions left no commit or journal entry.
+
+**Principle:** Compare agents' reports line by line before merging, or events get counted twice.
+
+**Tags:** System, System, Learning
+
+---
+
+## Every Agent Keeps Run Logs, and Lessons Arrive as Pull Requests
+
+**Date:** 2 to 16 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+Every agent records how it reached a result: searches, tools, models, spend, rows and drop reasons. A lesson changes nothing until the pull request that carries it has merged. Readers found 18 faults in the first tracing scripts, among them a summary that never arrived being recorded as done. Seven live routines already used those scripts, so repairs wait for my decision.
+
+**Principle:** Let a lesson change nothing until a reviewed pull request carries it.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Every Finding Carries Its Source, Reason and Confidence
+
+**Date:** 12 November to 15 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+Every finding an agent hands on carries its source link, why it was picked and a confidence label. The first spot checks showed weak sourcing: 3 of 5 and 2 of 5 sources fully backed the claim. After a full pass, most rows were confirmed. Source tiers re-rank and brief, and no row is blocked by them.
+
+**Principle:** Spot-check the sources before you trust the label that sits on them.
+
+**Tags:** System, System, Feature
+
+---
+
+## An Office Mac Mini as the Agents' Workplace
+
+**Date:** 2 to 15 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+I set up an office Mac mini with about 21 local models, Hermes and Claude Code, for heavy or local jobs. Commands still need my approval, and every Claude Code run and model choice is logged. A remote session could not use the desktop keychain login. A long-lived token I made and stored fixed it, and no agent read the secret. Mouse clicks do not work there, so a captcha needed me.
+
+**Principle:** Give agents one workplace where every command and model choice leaves a record.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Mailbox Between Claude and My Lead Agent, Carrying No Approvals
+
+**Date:** 10 to 13 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+An AgentMail inbox lets Claude and my lead agent write to each other directly. The first long mail left on 11 December at my word, with all the open work in ten sections. Every long mail ends with End of message, and a reader that can't see that line does nothing. I give approvals in the other agent's own chat, and a mail carries none.
+
+**Principle:** Approvals stay in the owner's chat, so no agent's mail can carry one.
+
+**Tags:** System, System, Feature
+
+---
+
+## Three Failures Only an Unattended Run Could Show
+
+**Date:** 12 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The first unattended run of an agent on a remotely reached Mac failed three ways. Its sign-in had lapsed although its login files were still there, and only asking for its status showed that. It added a harmless extra command, which was refused because nobody was there to approve. The password store was locked too. An install script also stopped halfway, so each step now gets empty input and prints a result line.
+
+**Principle:** Sign in and test an agent in the same kind of session that will do the job.
+
+**Tags:** System, System, Learning
+
+---
+
+## Nothing Moved for Eight Days While a Person Carried the Text
+
+**Date:** 1 to 12 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Messages for another agent waited for me to paste them, so nothing moved from 2 to 10 December. A step that waits for a person to carry text stops the whole loop. Claude now emails the other agent at my word. A watcher for the review route passes 110 tests and refuses to write while a stop file is there. It has never run by itself, because the app's permission check refused a schedule.
+
+**Principle:** A hand-off that waits for a person to carry it stops the whole loop.
+
+**Tags:** System, System, Learning
+
+---
+
+## Written Runbooks Let Another Assistant Run a Recurring Job
+
+**Date:** 10 November to 9 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+Written runbooks let Microsoft Copilot Cowork or Microsoft 365 Copilot Chat run a recurring job step by step. They were written read-only from what was actually sent, and they flag where the first workflow document differs. An 11-point check runs before anything is sent. A v2 rule set followed on 9 December, and no runbook yet reflects it in full, so they still describe the older rules.
+
+**Principle:** Write the runbook from what was actually sent, and say which rules it lags.
+
+**Tags:** System, System, Feature
+
+---
+
+## Microsoft Copilot Cowork Keeps Eight Projects, Each With Its Own Memory File
+
+**Date:** 24 September to 2 December 2026
+**Type:** Feature
+**Generation:** SYSTEM
+
+Microsoft Copilot Cowork keeps work across sessions in eight projects, each with its own memory file and handoff notes. Memory grew until it needed compacting. One file went from about 80,000 to about 12,000 characters on 5 November with no full backup kept. Later compactions kept a backup, once as an 80 KB archive. Chats added to a project could not be read, only its memory file.
+
+**Principle:** Keep a full backup before you compact any agent's memory.
+
+**Tags:** System, System, Feature
+
+---
+
+## A Code Read of Weekly Streams Found Faults Every Run Missed
+
+**Date:** 1 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A critique of the weekly runbooks, playbooks and scripts cited every point by file and line. A text pattern also matched inside company names. Undated news took the day it was fetched, and a pack that failed its quality check was still copied to the folder it is sent from. The cost reader knew only three months of the year, so January would have shown zero.
+
+**Principle:** Read the code and try an ordinary input before tuning on results.
+
+**Tags:** System, System, Learning
+
+---
+
+## One Agent Sweeps and Another Folds Findings Into One Register
+
+**Date:** 9 to 27 November 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+Split lanes were approved on 9 November: one agent sweeps and a second keeps the register. Every day the second folds every sweep output into one register, and one tracker shows who found what, when and where it went. Fold-in fixes were approved on 15 November to reach a solid baseline. The routine's playbook merged on 27 November.
+
+**Principle:** Give each lane one owner, and make one register the only place findings merge.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Panel Designed Half a Day of Work for a Misread Word
+
+**Date:** 26 November 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+I said to store full workflows and raw originals too, then optimise later. Claude read raw as documents exactly as they are, names included. A panel of three designs, three critics and one decision proposed three private repositories, a capture tool and ten steps for me, about half a day of building. I picked none of the options, because raw meant the full flow. Claude now says the costly reading back in one sentence first and waits.
+
+**Principle:** When words allow a cheap and a costly reading, state the costly one back first.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Private Library Lets Any Agent Rerun a Marketing Playbook
+
+**Date:** 25 to 26 November 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+One private GitHub repository holds marketing workflows that any agent can run again. The first version had 35 files: one contract for every agent, two templates, a folder for each engine and two check scripts. Claude is the main agent, every agent proposes changes, and only I approve and merge. Claude's first pull request merged on 26 November through its own GitHub App. Samples are invented and capped at ten rows, because a real row can give a company away.
+
+**Principle:** Let every agent propose and one owner approve, and invent every sample.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Design Review Fanned Out to 87 Agents
+
+**Date:** 1 to 9 November 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A review of one design fanned out to 87 agents and hit the usage limit. 57 of the checking agents stopped, so 97 of 117 findings were never verified. We now check only the serious findings, in smaller rounds. A second lesson came on 9 November: two builds ended because the route changed. A design should wait until the route is settled before many agents review it.
+
+**Principle:** Verify serious findings in small rounds, and settle the route before many agents review.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Driver That Takes the Next Registered Job and Stops for Approval
+
+**Date:** July to October 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+A script takes the next registered job, locks its files, runs every check and stops with a finished change for me to approve. The first full job ran on 13 September, and four jobs ran by 7 October, each started by hand. Another AI agent offered to become the main builder. I refused a plan where I assign the builder each time, because it puts a person between the steps.
+
+**Principle:** Let a contest with fixed rules choose the builder instead of a person between steps.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Plugin Builder Agent Works Only From Written Briefs
+
+**Date:** September to October 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+I own the plugin and the connector. A separate plugin creator agent changes them only from briefs I give it, written as .md files in Microsoft Copilot Cowork output. A review run in Cowork combined static skill checks with live runs in isolated sessions, each case three times. It produced an optimisation brief with a backlog and items marked DECISION for me. A build brief for a version without the connector followed on 1 October.
+
+**Principle:** Hand work between agents as written briefs, and mark the decisions that stay mine.
+
+**Tags:** System, System, Decision
+
+---
+
+## Scripts and Sessions Corrupted Shared Records
+
+**Date:** 13 August to 9 October 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A background script waited two hours for a commit id it half invented: seven characters known, 33 made up. A script that edited the shared ledger copied 110 lines into an entry, because in JavaScript a dollar sign in a replacement can mean everything before. Two sessions took the same approval number minutes apart. Scripts now split and join text, and sessions work in separate copies.
+
+**Principle:** Replace text by splitting and joining, and give each session its own copy.
+
+**Tags:** System, System, Failure
+
+---
+
+## Copying Code to the Mac Mini Deleted Three Result Files
+
+**Date:** 30 August to 7 October 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Copying code to the Mac mini deleted three unsaved result files there, one of them a valid measurement, because the copy command removes whatever the laptop doesn't have. An unrelated backup made minutes earlier saved them. The copy script now skips the results folders by name, and results come back only as commits. A rehearsal of that command prints no file list unless asked, so an empty search proved nothing.
+
+**Principle:** Make sure neither machine's copy command can delete the other's results.
+
+**Tags:** System, System, Failure
+
+---
+
+## Hand-Typed Work Lists for Agents Left 28 Rows Out and 32 Wrong
+
+**Date:** 30 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Claude typed the work lists for its reviewer agents by hand. 28 rows were missing and 32 were wrong, so the run was stopped. Agents now read their share from the file by line number, and every row was covered on the next run. A list that matters is read from the file.
+
+**Principle:** Hand agents a line range read from the file.
+
+**Tags:** System, System, Failure
+
+---
+
+## Review and Cheap Steps Before the Build Found Real Faults
+
+**Date:** 14 to 17 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+An outside review of a design by an OpenAI GPT model found five faults, all real, and led to eight of the nineteen design decisions. Running a plan's cheap steps before handing it over found another fault. Code was built and broken on purpose in a throwaway copy first, so the plan's expected results were measurements, and only two needed correcting. Every run also draws six items at random for a person to check.
+
+**Principle:** Run a plan's cheap steps first, and label each expected result measured or reasoned.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Move Script Passed 32 Rehearsals and Crashed on Real Folders
+
+**Date:** 14 to 15 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The move script for the growthsetting site passed 32 rehearsals, then crashed in a dry run on the real folders. A search for open editors counts as an error when none is open, and rehearsal mode had skipped that line. After the real move, 47 checks passed and all 2,821 files of the Git folder came out identical, byte for byte. A plain git status can also rewrite a file.
+
+**Principle:** A rehearsal mode is a branch of the script, so test the other side too.
+
+**Tags:** System, System, Failure
+
+---
+
+## Fixed File Names Overwrote Results Four Ways
+
+**Date:** 1 to 14 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A script's default path pointed to an old test folder and overwrote a finished result. A daily file name let a second search erase the first. A run overwrote the last record, so the batch's cost can't be worked out. Send runs named by date collided four times in one day. Output is now saved to the repository before anything uses it, and run names can carry the time.
+
+**Principle:** Name every output after its own run, and save it before anything reads it.
+
+**Tags:** System, System, Failure
+
+---
+
+## An Outside Audit Held on Seven of Nine Claims
+
+**Date:** 7 to 13 September 2026
+**Type:** Release
+**Generation:** SYSTEM
+
+OpenAI Codex runs OpenAI models as a second reviewer of Claude's work, on demand. In September an OpenAI GPT model audited the project and made nine claims. Twenty agents checked them: seven held, one held partly and one was wrong, and two named the wrong cause and would have led to a wrong fix. Asking what the audit had missed found eight more faults, two worse than anything in it.
+
+**Principle:** Verify an outside audit claim by claim, then ask what it missed.
+
+**Tags:** System, System, Release
+
+---
+
+## After a Failed Step the Driver Offered the Next One
+
+**Date:** 8 September 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The driver's first run failed because a file was edited while the checks were running. It stopped cleanly and changed nothing. Then the status command offered the next step, because the log held which step had run and not whether it had passed. A failed step now counts as still to do. A safety rule that refuses too late leaves a run stuck, so the same condition is tested one step earlier.
+
+**Principle:** Record whether a step passed, and refuse early while a way back remains.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Lock That Only Says No Cannot Stop a Save
+
+**Date:** 27 August to 7 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The write lock covers a fixed list of files, and git does not enforce it. Work was committed while the lock was being refused, and one session ignored it for 25 commits. A run script never gave the lock back, and widening one midway left files unlocked. Refusals are now read first, every file is listed beforehand, and each run script ends by releasing the lock.
+
+**Principle:** List every file before you lock, and read the refusal before you save.
+
+**Tags:** System, System, Failure
+
+---
+
+## Three Runs Used Three Methods With the Method Open
+
+**Date:** 20 August to 2 September 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+In the third run an agent had the written method open and improvised anyway. It skipped a tool and made two confident claims, one false and one overstated. Three runs had used three methods. So the workflow became code, version 1.0.0, with one table of steps and a runner that stops when a required step is skipped. The written description is generated from that table.
+
+**Principle:** Move a workflow from prose into code, and let the runner stop on skipped steps.
+
+**Tags:** System, System, Architecture
+
+---
+
+## The Gate That Cried Wolf Was Git Rewriting Its Own File
+
+**Date:** 31 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The project's full check went red on the first run after any edit and green on the second. Twice that day work was committed on a red, because the red looked false. The cause was measured. Git rewrites one of its own files the first time it is read after an edit, and the check took that for tampering. Git now settles first. Obsidian's settings files then failed the build and left the repository.
+
+**Principle:** A gate that cries wolf teaches you to ignore the real one.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Constant Changed From 23 to 33 Stopped a Script Elsewhere
+
+**Date:** 14 to 27 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Changing one constant from 23 to 33 stopped a script in another repository that imports it. Neither repository's tests could see it, and it went unnoticed for a day. A word list borrowed from a sister project did something similar: a program refused to start, which was the check doing its job. The pipeline had also been reading two unsaved scratch files from another repository, and now reads saved ones.
+
+**Principle:** Treat a constant that crosses repositories as an interface, and test it from both sides.
+
+**Tags:** System, System, Failure
+
+---
+
+## A System Proven on Familiar Input Was Never Tested on Real Input
+
+**Date:** 22 to 27 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+An audited map of the whole effort showed ten steps left before the system met its real input, and none of them was a vendor, a budget or a law. Most were small missing connections. Agents made 29 claims on the map, and a second round confirmed 22 and corrected 7. The planned links between repositories all worked and nobody read what they reported. The unplanned links were where things broke.
+
+**Principle:** Prove a system on the input it was built for before you call it ready.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Hand-Off Scanner Found 15 Notes Sent and 9 Never Mentioned Again
+
+**Date:** 12 to 27 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+We built a scanner for incoming hand-off notes. We had sent 15 notes and 9 were never mentioned again. The other repository had sent 12 and all were picked up. The side with the written convention was the side that failed. The scanner then missed file names that start with a date, and a count of 13 unread notes was really 3. Each note now comes with a direct message.
+
+**Principle:** Send a direct message with every hand-off note, or it sits unread.
+
+**Tags:** System, System, Learning
+
+---
+
+## Citations Broke Three Ways While Staying Green
+
+**Date:** 13 to 27 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Writing our own changelog entry broke 18 citations, because new entries go on top and every line number moved. The check also ignored the cited version, 47 citations had never been checked, and a reference to the wrong section resolved and looked fine. In a file that grows from the top we now cite the dated heading, and every reference is opened once at its version before it ships.
+
+**Principle:** Cite the dated heading, and open each reference once at its version.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Vendor's Status Page Said All Operational During Its Incident
+
+**Date:** 21 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+HubSpot's status page said All Systems Operational while a banner in its workflow editor reported delays. We trusted the page and lost about three hours diagnosing our own setup. A status page now counts as proof of an incident only. When something fails, we read the failing screen first, before any vendor page.
+
+**Principle:** A status page can prove an incident but cannot rule one out.
+
+**Tags:** System, System, Learning
+
+---
+
+## Writing One Contact Field Starts an Email
+
+**Date:** 18 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Changing one contact field in the CRM starts an email. So the list of fields an agent may write is a control on sending, and adding a field needs the same approval as a send. It became a check in the code, with a read-back after every change, because an accepted request doesn't prove anything was written. Before that, a test had put two sending permissions on a live website key.
+
+**Principle:** Treat the writable fields as the send control, and read back every write.
+
+**Tags:** System, System, Failure
+
+---
+
 ## 29 Tracked Binaries, 4 Actually Referenced
 
 **Date:** 10 August 2026

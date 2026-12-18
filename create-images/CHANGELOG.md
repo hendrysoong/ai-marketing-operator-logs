@@ -7,6 +7,118 @@ SVG diagram and hero image generation with visual perception rules and an exit g
 
 ---
 
+## Show the Model Real Illustrations and Make Wrong Files Visible
+
+**Date:** August to December 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+None of twelve public banner skills takes the logo, fonts and illustration style together, so installing one would not help. Banners looked generic because nothing showed the model a real illustration. In the agent's own view, not yet judged by anyone, a model shown real illustrations came much closer to the brand. In an earlier test, two fake logos had an odd colour or a cut edge, so a wrong pick was plain to see.
+
+**Principle:** Show the model real examples, and make a wrong file show on the finished page.
+
+**Tags:** Gen 3, Create-Images, Learning
+
+---
+
+## Figures as Page Text, and the Faults That Slipped Past Checks
+
+**Date:** August to December 2026
+**Type:** Failure
+**Generation:** GEN 3
+
+Four new figure kinds are page text instead of pictures: bars to scale, one big number, steps and two-way lanes. One operator log's smallest phone text went from 3.8px to 13.5px. Wrong figure data broke the site's build twice, because none of the 32 checks drew a figure. Article styles leaked into figures, and arrows broke the 6px rule to match a pilot. A check now holds each of these.
+
+**Principle:** Write each figure rule so a check holds it, and run a full build.
+
+**Tags:** Gen 3, Create-Images, Failure
+
+---
+
+## Atlas: Model the Framework First, Since a Pretty Room Explained Nothing
+
+**Date:** November to December 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+World Labs Atlas drew four rooms and one became an 8-second walk. A pretty room explained nothing. The framework is now modelled in 3D first and Atlas paints it in any style within seconds. The names stay real page text, because generated pictures cannot be trusted with words. Atlas reports no cost per job. Only a monthly limit on the maker's page caps spending.
+
+**Principle:** Model the idea first, then let the generator paint it.
+
+**Tags:** Gen 3, Create-Images, Learning
+
+---
+
+## Two Design Systems Shown Side by Side, and v1.2.0 Kept
+
+**Date:** 11 to 17 December 2026
+**Type:** Decision
+**Generation:** GEN 3
+
+A second design system, Lab Report, was made on claude.ai on 11 December for single documents, with a source beside every number. I asked to see both, so the same article and front page were set in each, for desktop and phone. Claude's first description of the second system was too harsh, and the side by side showed it. I kept v1.2.0 for the site, and one idea moves to its next version.
+
+**Principle:** When a choice is about looks, show both instead of summing up.
+
+**Tags:** Gen 3, Create-Images, Decision
+
+---
+
+## Atlas Managed 60 of 120 Frames, and Labels Collided
+
+**Date:** November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+Atlas failed a 120-frame job and managed 60, so the 60 were smoothed and played forwards, then backwards, which also hid the join. The film runs 9.75 seconds at 1.2 MB and starts only on screen and when the page is idle. The tool that hides names ran its test before anything was placed, so every list was wrong. The page now tries five layouts and keeps the first with no overlap.
+
+**Principle:** Place first, then test for overlap, and keep the first layout that has none.
+
+**Tags:** Gen 3, Create-Images, Learning
+
+---
+
+## 113 Figures Measured, and Text in Drawings Fell to 3 to 7px
+
+**Date:** November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+I called diagrams one of my biggest recurring problems, so every live figure was measured, 113 in all. Text in old drawings fell to 3 to 7px on a phone, most used boxes and arrows whatever the idea, and almost nothing was charted. The image engine's phone check had covered only the new figures set as text. A later recount found 135 figures on 42 pages.
+
+**Principle:** Measure every figure on a phone before redrawing any.
+
+**Tags:** Gen 3, Create-Images, Learning
+
+---
+
+## Three Measurements Were Right on Paper and Wrong on Screen
+
+**Date:** 3 to 12 November 2026
+**Type:** Learning
+**Generation:** GEN 3
+
+Text that read as 46 pixels inside a drawing was 41.4 on screen, because a size read inside a drawing is in the drawing's own units. A statement that table rows and their section were one colour had been worked out and not read off the screen. A lossless picture showed them one step apart, enough to appear as a faint box. A contrast script also misread one modern colour syntax.
+
+**Principle:** Read a size or a colour off the screen instead of working it out.
+
+**Tags:** Gen 3, Create-Images, Learning
+
+---
+
+## Type Sizes Moved Onto One 1.5 Ratio and Arrows Stop 6px Short
+
+**Date:** 7 to 9 November 2026
+**Type:** Release
+**Generation:** GEN 3
+
+A table showed that the homepage mock-up I liked used 20 text sizes, with near twins such as 26 and 27px. Version 1.1.0 put every heading in one typeface. Once live, its closing word stood at 20.5 times the body size. Version 1.2.0 put the large sizes on steps of 1.5 from the 18px body, and the homepage went from 12 sizes to 9. Every drawn arrow now stops 6px short of its box.
+
+**Principle:** Measure every size in a table, because near twins only show up there.
+
+**Tags:** Gen 3, Create-Images, Release
+
+---
+
 ## The Generator Stopped Reading Outside Its Own Repo
 
 **Date:** 7 August 2026

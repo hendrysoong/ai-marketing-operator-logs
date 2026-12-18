@@ -7,6 +7,230 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## Three Ways a Shared Workbook Broke Quietly
+
+**Date:** October to December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Saving a colleague's workbook through a code library would have dropped its sensitivity label, so the update edited its internal parts directly. None of its formulas held a stored result, so previews and bots see an empty summary until a person opens and saves it once in Excel. In an earlier workbook, a guard against harmful text turned our own formulas into plain text, and the checker passed them. I spotted it in a screenshot.
+
+**Principle:** Update a colleague's file without reshaping it, and check each save for what it drops.
+
+**Tags:** System, System, Learning
+
+---
+
+## An Email-Sync Tool Dated Emails Five Hours Ahead
+
+**Date:** 12 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The tool that copies emails into the CRM dated them five hours ahead. Nearly all of the emails carried a date after their own record was created, so evening emails showed the next day. Status notes and proposed CRM changes moved back a day. One shared function now corrects the date and fails if the vendor fixes the field.
+
+**Principle:** Fix a vendor's quirk in one function that fails loudly when the vendor repairs it.
+
+**Tags:** System, System, Fix
+
+---
+
+## Privacy Checks That Looked Clean Missed Names
+
+**Date:** 22 October to 12 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A name mask built from one list let a first name and a company from outside it reach the chat. A second mask let four names through because they are also dictionary words. A check for exact names let five one-person firms, named after their owners, onto a shared page. Checks now look inside every cell, and each reader gets a separate cut of one internal master.
+
+**Principle:** Scan every finished file for what its reader must not see.
+
+**Tags:** System, System, Fix
+
+---
+
+## Two Routes to One CRM Agreed on Everything
+
+**Date:** 11 to 12 December 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+A script now reads one campaign's emails and meetings live from the CRM. It found the same activity records as the daily copy, plus the text. Compared record by record, the two routes agreed on every member, task, meeting and status change. The copy still lacks what a status changed from and to, so those values come only from the live read. Email text stays out of the shared warehouse.
+
+**Principle:** Compare two routes record by record, because equal counts can hide missing content.
+
+**Tags:** System, System, Decision
+
+---
+
+## A Login Tool Hung for Months Until an Update
+
+**Date:** 11 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The CRM's command-line login had been written off in July because it hung. It hung again, then worked within minutes of updating the tool from version 2.141.6 to 2.161.16. Five months of work had gone around it. The workarounds were built on one failure that nobody had rechecked. Decisions that rest on a tool failing now name the version that failed.
+
+**Principle:** Write the tool version next to any decision that rests on a failure.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Journal Said the Sync Had Not Restarted
+
+**Date:** 28 August to 10 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The journals said a paused sync of marketing contacts had not restarted, and a session in October repeated it. A count showed it had loaded since 6 October: tens of thousands of rows, none with an email, name or phone. A new column fills only on rows that reload afterwards, so campaign status was there for about 15 percent of rows. A blank means not reloaded.
+
+**Principle:** Ask the data what ran, then ask what a blank means.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Vendor CLI Cut Output at 64 KB and Still Reported Success
+
+**Date:** 20 August to 3 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A vendor's command-line tool cut its output at 64 KB when a script read it directly, and still reported success. The same call gave 65,437 bytes that way and 86,793 bytes into a file, so output now goes to a file first. Later an attachment reader cut a CSV at 32 KB, and fewer than a third of the rows arrived at first.
+
+**Principle:** Count the rows that arrived, because a truncated read still reports success.
+
+**Tags:** System, System, Fix
+
+---
+
+## A Masking Command Printed the Key It Hid
+
+**Date:** August to November 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+An agent printed a live API key into the session log with the very command meant to hide it. The command hid only what followed the first equals sign, and the file held the key on both sides. The key was replaced at the vendor. A safe viewer now shows only lengths, character patterns and known key names. In November a search printed a new key 18 minutes after it was saved, so instructions now name the secret folders as off limits.
+
+**Principle:** Hide everything that is not on an approved list, and never hide by position.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Cancelled Status on Email Tasks Meant the Email Was Sent
+
+**Date:** 5 to 16 November 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Microsoft Copilot Cowork read Salesforce through a Microsoft Power Platform connection. Some join queries failed with an error, so they were rewritten as simpler ones. In this org a Cancelled status on email tasks means the email was actually sent. A count that skips Cancelled tasks misses real emails. A label means what the org made it mean.
+
+**Principle:** Look up what a status means in this org before you read it.
+
+**Tags:** System, System, Learning
+
+---
+
+## No Network Was the Agent's Own Sandbox
+
+**Date:** 16 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+An agent reported no network, and a whole document was written on that basis until I asked whether my connection was on. The agent's own sandbox had blocked the call, and retried outside it the lookup worked at once. A tool that cannot see its subject reports that nothing is there. An August rule already said to make the call before reporting a wall.
+
+**Principle:** Before you report no network, check whether your own sandbox blocked the call.
+
+**Tags:** System, System, Learning
+
+---
+
+## Matching Records by Address or Name Failed in Four Ways
+
+**Date:** 11 to 28 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The check's first run raised three alarms and two were false, because it looked people up by address and 401 rows share one. An import by address changes the record that was active last and reports success. Loose name matching nearly excluded the wrong companies twice. Asking for the record id in every export removed 14 false alarms in a rehearsal. The tool now asks a person when it isn't sure.
+
+**Principle:** Match on the record id, and test the checker before you act on it.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Fingerprint That Ignored the Clock Let Two Builds Differ
+
+**Date:** 27 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Two builds from the same data, six hours apart, showed two different figures in one cell under the same fingerprint. The figure depended on the hours since the last email, and the fingerprint ignored the clock. The time window is now part of it. The same day, in zsh, two options kept in one variable arrived as one word and a build reported success. Runners now check what each step printed.
+
+**Principle:** Put every input a figure depends on, including time, into its fingerprint.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Frozen Local Copy Was Incomplete and Missing Records
+
+**Date:** 25 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The published entry said to read the full frozen export for structure work. That copy is incomplete. A sister project blamed the copy's age for its wrong answers. Checked against the live warehouse, the age explains 0.4 percent of them. The July copy misses many records, and 99.6 percent of those existed before the copy was made. The same export would leave the same hole, so a refresh needs a comparison with the warehouse.
+
+**Principle:** Compare a frozen copy with the live source before you rely on it.
+
+**Tags:** System, System, Fix
+
+---
+
+## No Match Was Wrong for Accounts We Already Knew
+
+**Date:** 13 to 17 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+The company matching filed an existing account as unknown because it compared email domains in one field that held a parent brand's. It now also compares names and the domains of people on file, and never picks between two candidates. Given names without web addresses, it called 19 of 58 companies unknown, and five were existing accounts. No match is a claim too, so a second look now sits behind it.
+
+**Principle:** Treat a no-match as a claim and give it its own second check.
+
+**Tags:** System, System, Fix
+
+---
+
+## The Website Field Cannot Serve as a Company Key
+
+**Date:** 15 to 17 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+An agent wrote a fourth version of the rule that turns a web address into a matching key, because an old decision said none existed. One had been built five days earlier. The fourth now calls the original. Across two repositories about 20 versions of that small job exist. The field itself fails as a key too: about two thirds of the shared addresses join organisations with nothing in common.
+
+**Principle:** Search for the finished thing before building it, and never key on a shared field.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Fresh Export Was a Different Report Full of Template Tags
+
+**Date:** 11 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The job was to make upload files with email addresses from an existing list. That list held none. An agent said so before building anything, and a fresh export arrived the same day. It was a different report: 154 columns instead of 69, with email addresses and tens of thousands of unfilled template tags sitting in the id fields. Ids are now accepted only if they have the right shape.
+
+**Principle:** Validate an id's shape before you trust a column that holds ids.
+
+**Tags:** System, System, Learning
+
+---
+
 ## One Join Key With Two Normalisers Is Two Keys
 
 **Date:** 10 August 2026

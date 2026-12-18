@@ -7,23 +7,26 @@ governed Context loaded — voice · ICP · messaging · rules
 GROUP            CAPABILITY                    LOG      ENTRIES
 ───────────────────────────────────────────────────────────────
 System           deep dives                    active         8
-Create           create-articles               active        75
+System           context                       active        36
+Create           create-articles               active        89
 Create           create-compiler               active         6
-Create           create-images                 active        26
+Create           create-images                 active        34
 Create           create-social                 active         1
-System           data verification             active        70
-System           data measurement              active        58
-System           data pipelines and sources    active        71
-System           governance                    active        56
-System           gtm measurement               active        55
-System           gtm verification and sources  active        69
+System           data verification             active        75
+System           data measurement              active        76
+System           data pipelines and sources    active        87
+System           distribute                    active        19
+System           governance                    active        93
+System           gtm measurement               active        70
+System           gtm verification and sources  active        93
 Listen           listen-competitors            beta          12
-System           orchestrate                   active        83
+System           orchestrate                   active       124
 Replicate proof  create portability proof      active        10
-System           signal                        active        48
-System           system architecture           active        81
+System           signal                        active        60
+System           skills-benchmark              active        33
+System           system architecture           active        99
 ───────────────────────────────────────────────────────────────
-16 capabilities · 729 entries · 15 active · 1 beta
+19 capabilities · 1025 entries · 18 active · 1 beta
 ```
 
 > `LOG` is whether the operator log for that capability is still being written to. It is not the
@@ -39,11 +42,11 @@ Raw documentation of AI Marketing Engineering by Hendry Soong.
 
 These logs capture the real work of operating the AI Marketing Framework. Not polished thought leadership. Timestamped entries showing iterations, failures, and extracted principles from running production systems.
 
-What I changed, what broke, what I learned. 729 records — 721 changelog entries plus 8 deep dives — across 15 tracks and 7 named engines, with 3 more planned, built over 3 generations. The Foundation entries (v0.1 to v0.3) show context engineering in action: designing the brand voice, ICP, and positioning that shape every AI output. Everything after that is iteration, failure, and extracted principles.
+What I changed, what broke, what I learned. 1025 records — 1017 changelog entries plus 8 deep dives — across 18 tracks and 7 named engines, with 3 more planned, built over 3 generations. The Foundation entries (v0.1 to v0.3) show context engineering in action: designing the brand voice, ICP, and positioning that shape every AI output. Everything after that is iteration, failure, and extracted principles.
 
 The system uses context engineering as its core discipline: designing the information layer that all AI engines share, so outputs stay consistent across articles, images, competitive intelligence, and social content.
 
-> **Note on the two totals, because they are not the same number.** The site publishes **722**: 714 changelog entries plus 8 deep dives. This repo holds **729**: the same 714 entries, plus 7 that exist only here, plus the same 8 deep dives. The 7 are the deliberate Create-Articles curation — this repo splits some releases into finer version rows, and they are kept because they are real evidence rather than rounding. Note that the changelog count alone lands on 721, which equals the site's headline by coincidence (714 + 7) and not by parity. Every other track mirrors the site exactly.
+> **Note on the two totals, because they are not the same number.** The site publishes **1018**: 1010 changelog entries plus 8 deep dives. This repo holds **1025**: the same 1010 entries, plus 7 that exist only here, plus the same 8 deep dives. The 7 are the deliberate Create-Articles curation — this repo splits some releases into finer version rows, and they are kept because they are real evidence rather than rounding. Note that the changelog count alone lands on 1017, which equals the site's headline by coincidence (1010 + 7) and not by parity. Every other track mirrors the site exactly.
 
 ---
 
@@ -51,7 +54,7 @@ The system uses context engineering as its core discipline: designing the inform
 
 | Engine | Purpose | Version | Lifecycle |
 |---|---|---|---|
-| Create-Articles | Content generation with 3-tier validation | v8.3.0 | Stable |
+| Create-Articles | Content generation with 3-tier validation | v8.3.1 | Stable |
 | Create-Images | SVG diagrams and hero images with 10 perception rules and 9-check exit gate | v4.8.0 | Stable |
 | Create-Compiler | Field validation with 22 checks, review agent, and closed-loop feedback | v2.0.1 | Retired |
 | Listen-Competitors | Competitive intelligence with synthesis | v3.3 | Dormant |
@@ -65,7 +68,7 @@ Three more engines are planned (working titles): **Listen-Account**, **Signal-Ac
 
 ## The Pipeline
 
-Articles flow through three engines: **Create-Articles** generates structured JSON with visual insertion points (0 SVGs). **Create-Images** generates SVG diagrams and hero images through a 9-check exit gate. **Create-Compiler** validates fields with 22 checks plus a 7-question review agent, classifies issues through a 4-tier router, and sends reverse manifests back to upstream engines. Output publishes to a headless CMS (Neon + Payload + Vercel) via publishing SDK. Closed-loop feedback. Each engine has its own context window, validation system, and version history.
+Articles flow through two engines. **Create-Articles** writes structured JSON with a marked slot for every visual. **Create-Images** draws the SVG diagrams and hero images, and each must pass a 9-check exit gate. **Create-Compiler** ran third, with 22 checks and a review agent, until it was retired. Finished articles are files in the site's repository, published by pull request. Each engine has its own context window, validation and versioning.
 
 ---
 
@@ -79,36 +82,42 @@ ai-marketing-operator-logs/
 ├── SYSTEM-STATUS.md                  Current engine versions, live reference
 ├── .ai/
 │   └── CLAUDE.md                     Agent routing — shows orchestration pattern
+├── context/
+│   └── CHANGELOG.md                  36 entries
 ├── create-articles/
-│   └── CHANGELOG.md                  75 entries
+│   └── CHANGELOG.md                  89 entries
 ├── create-compiler/
 │   └── CHANGELOG.md                  6 entries
 ├── create-images/
-│   └── CHANGELOG.md                  26 entries
+│   └── CHANGELOG.md                  34 entries
 ├── create-social/
 │   └── CHANGELOG.md                  1 entry
 ├── data/
-│   └── CHANGELOG.md                  70 entries
+│   └── CHANGELOG.md                  75 entries
 ├── data-measurement/
-│   └── CHANGELOG.md                  58 entries
+│   └── CHANGELOG.md                  76 entries
 ├── data-pipelines/
-│   └── CHANGELOG.md                  71 entries
+│   └── CHANGELOG.md                  87 entries
+├── distribute/
+│   └── CHANGELOG.md                  19 entries
 ├── governance-log/
-│   └── CHANGELOG.md                  56 entries
+│   └── CHANGELOG.md                  93 entries
 ├── gtm/
-│   └── CHANGELOG.md                  55 entries
+│   └── CHANGELOG.md                  70 entries
 ├── gtm-verification/
-│   └── CHANGELOG.md                  69 entries
+│   └── CHANGELOG.md                  93 entries
 ├── listen-competitors/
 │   └── CHANGELOG.md                  12 entries
 ├── orchestrate/
-│   └── CHANGELOG.md                  83 entries
+│   └── CHANGELOG.md                  124 entries
 ├── replicate/
 │   └── CHANGELOG.md                  10 entries
 ├── signal/
-│   └── CHANGELOG.md                  48 entries
+│   └── CHANGELOG.md                  60 entries
+├── skills-benchmark/
+│   └── CHANGELOG.md                  33 entries
 ├── system-architecture/
-│   └── CHANGELOG.md                  81 entries
+│   └── CHANGELOG.md                  99 entries
 └── deep-dives/
     ├── 23-iterations-content-system.md
     ├── build-log-001-content-system.md
@@ -126,7 +135,7 @@ ai-marketing-operator-logs/
 
 Entries are reverse chronological (newest first). Each includes the trigger, solution, and extracted principle. Updated as development continues.
 
-Log entries cover 15 tracks: create-articles, create-compiler, create-images, create-social, data, data-measurement, data-pipelines, governance-log, gtm, gtm-verification, listen-competitors, orchestrate, replicate, signal, system-architecture. Each has its own CHANGELOG.md.
+Log entries cover 18 tracks: context, create-articles, create-compiler, create-images, create-social, data, data-measurement, data-pipelines, distribute, governance-log, gtm, gtm-verification, listen-competitors, orchestrate, replicate, signal, skills-benchmark, system-architecture. Each has its own CHANGELOG.md.
 
 ---
 

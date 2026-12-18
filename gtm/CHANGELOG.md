@@ -7,6 +7,216 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## Forty Rows Marked Not Found Were Searches That Timed Out
+
+**Date:** 3 to 10 December 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Microsoft 365 Copilot Chat marked 40 rows as not in Salesforce. Most of those searches had timed out and returned nothing. Corrected, a few were found or likely matches, and the rest became not yet checked. The two routes have different gaps. The live plugin lists only people we may email. The search connector finds anyone but gives no ids and times out. So each answer now names its route.
+
+**Principle:** Count a search that timed out as unchecked, and name the route you used.
+
+**Tags:** System, System, Failure
+
+---
+
+## The Data Interface Held 2 Questions, the Export 9
+
+**Date:** 13 August to 21 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The webinar platform's data interface showed 2 questions. The chat export from its dashboard held 43 messages and 9 questions, and Claude had quoted the 2 with confidence. Earlier, an agent wrote in three documents that the platform keeps no campaign tags, and it does, at another address. The export is now requested after every webinar. Not there is only true of the place you looked.
+
+**Principle:** State where you looked before you say something does not exist.
+
+**Tags:** System, System, Learning
+
+---
+
+## Machine Actions Counted as a Person's Reply, Open or Click
+
+**Date:** August to September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A bounce notice counted as a reply, a mail program that loads images counted as an open, and a link scanner counted as an unsubscribe. An audit counted far more opens and clicks than the field history showed, because HubSpot's counters run for the life of a contact. Only changes inside the send window count now, and replies are the one signal this workflow trusts.
+
+**Principle:** Count only changes inside the send window, and trust replies over opens and clicks.
+
+**Tags:** System, System, Learning
+
+---
+
+## Three Refusal Codes Settled What a HubSpot Key Could Do
+
+**Date:** August to September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The HubSpot connection was tested live instead of read from notes. It held seven permissions, all for reading, and nine sending functions refused, each naming the permission it missed. So the limit was ours. A 403 says the permission is missing, a 400 that it exists but the request is wrong, a 405 that the call is the wrong kind. An empty request tests a permission without creating anything.
+
+**Principle:** Send an empty request to learn what a key can do, and name the key refused.
+
+**Tags:** System, System, Learning
+
+---
+
+## Spend Caps and Vendor Ledgers Were Wrong in Five Ways
+
+**Date:** 18 August to 17 September 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Our vendor records were all wrong, and nearly all of one month's usage sat in no ledger. The caps were wrong too. One covered only the test call, one guarded the old connection, one counted all spending ever instead of one run, and one ignored per-person billing. A refused search had been recorded as free. Caps now sit per run, where every call passes, and a refusal stops the run.
+
+**Principle:** Read what a cap compares against, and put it where every call passes.
+
+**Tags:** System, System, Fix
+
+---
+
+## Deletion Used the Same Kind of Call as Creation
+
+**Date:** 18 August to 16 September 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+HubSpot deletes with the same type of request that creates, so a guard that blocks delete calls blocks nothing. The program that writes contacts and the tool that edits landing pages check each call's exact address instead. The documentation listed an address that is absent from this account and omitted the one that deletes pages. The block list was built by testing each address with read-only calls.
+
+**Principle:** Guard the exact address of each call, since creating and deleting can share one type.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A False Zero, a Stale Log and Checks Blind to Empty Input
+
+**Date:** 23 August to 14 September 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A script read the vendor's answer one level too high and printed zero, which was caught before anyone reported it. A week later a log still said 8 of 25 found, while the files held 23, because the repair reached only the script. A check said ok for a company it had no data on. A typed-in date repeated yesterday's answer. Every check is now asked what it reports when its input is empty.
+
+**Principle:** Ask each check what it says when its input is empty.
+
+**Tags:** System, System, Fix
+
+---
+
+## Untested Claims About Tools and Absence Kept Being Wrong
+
+**Date:** 15 August to 1 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Our notes said a vendor could not return data, a tool was missing, a search gave only headlines and a purchase was still open. A sister project held the tool. One limit was our own. The purchase had been rejected four days earlier, with reasons. An agent had repeated the first claim three times as fact. A claim about a tool now needs a saved test result.
+
+**Principle:** Run the test before stating a limit, and save the result next to the claim.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Workflow Succeeded and Reached Nobody
+
+**Date:** 18 to 24 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A HubSpot workflow can run, report success and reach nobody. HubSpot delivers marketing email only to contacts marked for marketing, so three test emails would have been accepted and never sent. Workflow actions were also delayed for every contact once, and two workflows on one trigger sent a duplicate. Field history became the run detector, because a change made by the workflow proves its first step ran. Every write is now read back.
+
+**Principle:** Prove a workflow ran from the data it changed, because its own success report proves nothing.
+
+**Tags:** System, System, Learning
+
+---
+
+## Check Your Own Records Before Any Outside Search
+
+**Date:** 14 to 19 August 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+The tools my agents and I built from 14 August check our own records before any outside search. So a customer's name does not reach a search vendor before we know they are a customer. The rules on which data may go into a web search were locked and written down, and what only our CRM knows stays out of them. A spending limit on the search tool refuses before the call is made.
+
+**Principle:** Check your own records first, so no customer's name reaches an outside search vendor.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Hard Bounce Is Not One Thing
+
+**Date:** 13 to 14 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+Of all hard bounces, only about 42 percent say the address is dead. About 22 percent are full mailboxes and 16 percent are servers refusing our mail. The gate built earlier that day dropped all of them in one line, and each reason now has its own verdict and test. Four reviewing agents raised 46 findings and 46 others tried to refute them. Ten held. One would have cleared everyone from an empty do-not-contact file.
+
+**Principle:** Split a catch-all status by its reasons before you build a gate on it.
+
+**Tags:** System, System, Fix
+
+---
+
+## 35 Checks Passed With Do-Not-Touch Contacts Still on the Send
+
+**Date:** 11 to 13 August 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Hours before a send, hundreds of contacts from lists named "Do Not Touch" turned up on it, although 35 checks had passed. The lists came from the whole database and nobody had read their names. A check that reads the finished files then found a third opt-out field nobody had read, and people who had declined by topic. "Do not use" sounded alike and meant an old list.
+
+**Principle:** Read the list names, and check the finished files instead of the rules that made them.
+
+**Tags:** System, System, Failure
+
+---
+
+## One Sentence Had Four Readings, Hundreds of People Apart
+
+**Date:** 11 to 13 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+A colleague's wish to be left out was passed on as "everything I own", and far too many people came off. The sentence had four fair readings, hundreds of people apart. Two such requests got two separate tools, because one rule for both would have removed the wrong people. A wish is now written down, with every reading counted, before anyone acts.
+
+**Principle:** Write down every reading of a request, with its count, before acting on it.
+
+**Tags:** System, System, Decision
+
+---
+
+## Four Minutes of Real Import Beat Hours of Reasoning
+
+**Date:** 11 to 12 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The plan said an email column would reach many more people. In the first real import every such row failed, because the tool also wants a CRM id. Hours later that finding was wrong too. The limit belongs to one import mode, and the screen before it offers another that needs only an address. It recovered most of the failed rows.
+
+**Principle:** Run a two-row import before planning around a limit, then ask which mode owns it.
+
+**Tags:** System, System, Learning
+
+---
+
+## The Rebuild Rule Was Set Before the Number Arrived
+
+**Date:** 11 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+Before the new export arrived, the rule was fixed. A handful of new opt-outs meant subtract them from the old lists, and a few hundred meant rebuild. The first check counts new opt-outs, so nobody deletes opted-out people from an export before sharing it, because with those rows gone the count would have returned zero. The count came in low, so the lists were updated by taking people off.
+
+**Principle:** Fix the decision rule before the number arrives, and keep the rows the count needs.
+
+**Tags:** System, System, Decision
+
+---
+
 ## A Fluent Explanation of a Gap Is Not Evidence
 
 **Date:** 11 August 2026

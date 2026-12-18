@@ -7,6 +7,76 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## A Read-Only Door to the CRM That Refuses Every Write
+
+**Date:** 12 December 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+On 12 December Claude built a single command for reading the CRM. Only a SELECT passes, every record must come back, and a daily call limit applies. Each query is wrapped inside another SELECT, so the database itself refuses anything that writes. A planted write was rejected before it ran. Hermes, which uses only local models, may read through it, because its answers stay on the machine.
+
+**Principle:** Let the database itself refuse writes, so safety does not depend on your own code.
+
+**Tags:** System, System, Architecture
+
+---
+
+## A Country Filter Knew Two Spellings and Missed a Third
+
+**Date:** 10 December 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A CRM report showed only a quarter of one country's clients. It accepted two spellings of the country, and the missing clients sat under a third spelling, except one with no country at all. Our own search of a list of names then called two people missing who were in the CRM. An assistant that finished only seven names exposed three blind spots: swapped names, another spelling and accents.
+
+**Principle:** Find the spellings the data actually holds before you trust a count.
+
+**Tags:** System, System, Fix
+
+---
+
+## Thirteen Agents Graded Tool Costs and Seven Answers Flipped
+
+**Date:** 4 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Thirteen agents graded what 17 data tools cost. A second pass, told to disagree, overturned 7 of the 17 answers. All seven came from one mistake: assuming the company pays because the vendor usually charges. The tool register has no field for cost or owner, so nobody could look it up.
+
+**Principle:** Grade a cost only from a record that names who pays.
+
+**Tags:** System, System, Learning
+
+---
+
+## One Tool Answers Whether We Already Know a Company
+
+**Date:** 14 August 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+Two older copies disagreed about the same company name, so one tool now answers the question do we already know this company. It publishes every suspicion with how it was found, how strong it is and the one check that would settle it. It never assigns a match itself.
+
+**Principle:** Publish each suspected match with its strength and its settling check, and let a person assign it.
+
+**Tags:** System, System, Architecture
+
+---
+
+## Matching Never Read the Field Where a Record Names Its Company
+
+**Date:** 13 August 2026
+**Type:** Fix
+**Generation:** SYSTEM
+
+A record can name its company directly, and our matching had never read that field. Three companies were missing and three sat under the wrong record. One finding, never had a conversation, was wrong because of it, since the real record had a call that same day. Separately, a person with a private address was shown with a huge number of colleagues, everyone on the same free mail provider. A shared helper now answers unknown instead.
+
+**Principle:** List every field a record can name its company in, then test that matching reads each.
+
+**Tags:** System, System, Fix
+
+---
+
 ## A Handoff Claimed Completeness and Dropped Four Rules
 
 **Date:** 10 August 2026

@@ -7,6 +7,174 @@ Mirrored from the canonical page above, newest first.
 
 ---
 
+## A Checker Reopened Every Cited Page and Looked for the Quote
+
+**Date:** 10 December 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A checker opens each page that an AI researcher cites and looks for the quoted words. Two planted false quotes were caught first. Then 118 of 123 quotes were found, and 5 need a person. A second pass reopened every link, and about a quarter of the findings were corrected or dropped. One finding misread a real quote, and a word check cannot catch that, so someone still reads the findings that matter.
+
+**Principle:** Plant false quotes to prove the checker fires, then read what it passes.
+
+**Tags:** System, System, Learning
+
+---
+
+## Two Reviewer Agents With Opposite Briefs Judged 46 Claimed Links
+
+**Date:** 29 September to 1 October 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Two reviewer agents with opposite briefs judged each of 46 claimed links between companies: 20 were the same group, 23 were not, and 3 stayed unsure. Earlier, reviewers had rejected 13 claimed links, and links based on names or email domains were about half wrong, so they are now marked to check. 15 reviewer agents also found 13 links the matching had missed.
+
+**Principle:** Give two reviewers opposite briefs, and mark a link to check until both agree.
+
+**Tags:** System, System, Learning
+
+---
+
+## Rerunning a Corrected Step on Its Output Let 25 Blocked Companies In
+
+**Date:** 1 October 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+Rerunning a corrected step on its own output let 25 blocked companies back in, and the list jumped by about a third. Only the size of the jump gave it away. Steps now rerun on their original input. The same week, two tests of the same thing had used windows of 90 days and 12 months and disagreed. With one window everywhere, most open cases settled.
+
+**Principle:** Rerun a corrected step on its original input, and use one time window everywhere.
+
+**Tags:** System, System, Failure
+
+---
+
+## A Small Local Model Copies Sentences While Plain Code Judges Them
+
+**Date:** 17 to 20 September 2026
+**Type:** Architecture
+**Generation:** SYSTEM
+
+A small free model on a Mac mini reads pages for one question. It only copies out sentences, and plain code judges them. Of 62 sentences it copied, none was invented. The small model may close an item, but it never keeps one open on its own word. A random fifth of its closures goes to a paid model as a check.
+
+**Principle:** Let a cheap model extract and plain code decide, and sample its rejections.
+
+**Tags:** System, System, Architecture
+
+---
+
+## The Search Cost $2.64 and Reading Would Cost 21 Million Tokens
+
+**Date:** 17 to 20 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+A first pass ran 120 searches for $2.64 and found 583 new sites. The search was the cheap part. Reading all 583 sites would take about 21 million tokens. Reading an earlier batch of 140 had used about five million. Every wider search adds pages to read, and the reading costs far more than the search.
+
+**Principle:** Before widening a search, price the reading as well as the search itself.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Single 86 Percent Accuracy Figure Hid the Useful Part
+
+**Date:** 17 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+One accuracy figure, 86 percent, hid the useful part of a model test. When the model ruled a case out, it was right 21 of 21 times. When it said a case was still open, it was right 5 of 9. Half of what it missed came from fetching pages. Only 11 of 22 cases had their answer on a page that could be opened.
+
+**Principle:** Split an accuracy figure by the answer given before you decide what to trust it for.
+
+**Tags:** System, System, Learning
+
+---
+
+## Every Check Was Green and the Email Was Still Wrong
+
+**Date:** 7 to 11 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+A test email opened with a quote about a benchmark for cold emails, above a text on another subject. Every check was green, because the relevance check had found the word "skill". I caught it. Later, all fifteen checks passed on drafts where, at 10 of 15 companies, the gap the email speaks to had already been filled. The checks ask whether an email is accurate. None asks whether the reader still has the problem.
+
+**Principle:** A matching word does not prove relevance, and a green check is only as wide as its question.
+
+**Tags:** System, System, Failure
+
+---
+
+## An Agent Invented 15 of the 20 Names It Gave Its Helpers
+
+**Date:** 7 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+The main agent gave its helpers 20 records to research and had made up 15 of the names, because its own table showed none. Six helpers ran 30 web searches on invented names before it was stopped. Helpers now get a key and read the name from the record themselves. Two days later a hand-typed list held twelve entries where its rule gave ten, so such lists now come from the rule.
+
+**Principle:** Hand a helper a key, and let a rule produce every list.
+
+**Tags:** System, System, Failure
+
+---
+
+## 18 of 18 Searches Returned Nothing Because of a Semicolon
+
+**Date:** 7 September 2026
+**Type:** Failure
+**Generation:** SYSTEM
+
+All 18 searches in a vendor's database returned nothing, which looked like a finding. The search terms had been joined with semicolons, but the vendor splits at commas, so each search looked for one impossible term. If every row comes back empty, the script now suspects the query first. A day earlier, a control search on known cases had told a real zero from a broken query.
+
+**Principle:** When every row comes back empty, suspect the query before you believe the result.
+
+**Tags:** System, System, Failure
+
+---
+
+## Rules and a Spend Cap Written Before the First Paid Query
+
+**Date:** 31 August to 3 September 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+Two paid tests wrote their rules before the first query. For the first, four reviewers attacked the rules and found 46 problems, ten of them blocking. Every fix was free, because nothing had been bought. For the second, a spending cap and the allowed conclusions came first too, so its numbers count as a measurement. Its cost estimate came from a one-result test and was off threefold. Costs now come from the vendor's own figure.
+
+**Principle:** Write the rules, cap and permitted conclusions before the first paid query.
+
+**Tags:** System, System, Learning
+
+---
+
+## A Cheap Stage That Only Rejects and a Test That Proves Little
+
+**Date:** 31 August 2026
+**Type:** Learning
+**Generation:** SYSTEM
+
+The cheap automatic stage may only reject pages and never approve them. It removed 182 of 390 for cents and left every approval to a full read. Pages that could not be opened stayed in the count. The first test, 390 pages for $0.42, measures nothing yet. 94 of 208 pages could not be read. No accuracy figure may be quoted until three independent readers rate it.
+
+**Principle:** Let a cheap stage reject only, and count the pages it could not open.
+
+**Tags:** System, System, Learning
+
+---
+
+## A New Signal Passes by Its Design or by a Measured Test
+
+**Date:** 15 August 2026
+**Type:** Decision
+**Generation:** SYSTEM
+
+A new signal can enter the customer model in two ways. If it cannot be wrong in the direction we would act on, such as a check that only says yes or unknown, its design is the proof. If it reads language, it must pass a measured test first. One measured test for every signal, tried on our most governed check, would have thrown that check out.
+
+**Principle:** Pick the proof that fits the signal, and drop any rule that rejects your best work.
+
+**Tags:** System, System, Decision
+
+---
+
 ## A Green Gate Answered Only the Question It Encoded
 
 **Date:** 10 August 2026
