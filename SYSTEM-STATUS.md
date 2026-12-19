@@ -1,29 +1,27 @@
-# System Status
+# System status
 
-> Current engine versions as of August 2026. Updated with each release.
-> Part of the [AI Marketing Operator Logs](README.md) by [Hendry Soong](https://www.hendry.ai)
+> Where each engine stands, from the Engines table on [hendry.ai](https://hendry.ai/ai-marketing/operator-logs). Part of the [AI Marketing Operator Logs](README.md).
 
-Status and version are mirrored from the engine repository's own status file. `Last Updated` is the
-date that version was set, not the date the engine was last used.
+| Engine | What it does | Status |
+|---|---|---|
+| Orchestrate | Control plane that runs the other engines and records what each run did | Built |
+| Context | Shared facts, rules and formats every agent reads, and memory that outlives a session | Built |
+| Data | Usable inputs, with proof of where each one came from | Built |
+| Signal | Holding and scoring what matters, with extraction kept apart from judgement | Built |
+| Distribute | Publishing and sending: the website’s release path, its checks, and email | Built |
+| Create-Articles | Content generation with 3-tier validation | Stable (v8.3.1) |
+| Create-Images | SVG diagrams and hero images with 10 perception rules and 9-check exit gate | Stable (v4.8.0) |
+| Create-Compiler | Field validation with 22 checks, review agent, and closed-loop feedback | Retired: tools/validate is authoritative |
+| Create-Social | LinkedIn carousel generation | Dormant: spec frozen March 2026 |
+| Listen-Competitors | Competitive intelligence with synthesis | Dormant: no outputs since February 2026 |
+| Create-Articles-Replicate | Portable content engine tested on 3 brands | Production |
+| Listen-Competitors-Replicate | Portable competitive intel for other brands | Validated |
+| Skills Benchmark | Public tests of whether marketing skills beat the bare model | Built |
 
-| Engine | Version | Status | Last Updated |
-|---|---|---|---|
-| Create-Articles | v8.3.1 | Stable | August 2026 |
-| Create-Images | v4.8.0 | Stable | August 2026 |
-| Create-Compiler | v2.0.1 | Retired | April 2026 |
-| Listen-Competitors | v3.3 | Dormant | February 2026 |
-| Create-Social | v1.0.2 | Dormant | March 2026 |
-| Create-Articles-Replicate | v3.0 | Production | January 2026 |
-| Listen-Competitors-Replicate | v1.0 | Validated | January 2026 |
+**Retired** means another tool took over its job, and its log stays as history. **Dormant** means it has produced nothing new since the date given.
 
-**Retired** means the engine's role moved elsewhere and its files are retained as history —
-`tools/validate` is authoritative for validation. **Dormant** means the spec is frozen and the
-engine has produced no new output: Listen-Competitors since February 2026, Create-Social since its
-spec froze in March 2026.
+## In numbers
 
-## Architecture
-
-- **Orchestration:** GitHub-based with CLAUDE.md routing
-- **Pipeline:** Create-Articles → Create-Images → validation → article files in the site's repository, published by pull request
-- **Total curated iterations:** 1025 — 1017 changelog entries plus 8 deep dives, across 18 tracks. Of the 1010 that mirror the site, 145 are attributed to the 7 named engines and 865 to cross-engine system work; 7 exist only here (declared Create-Articles curation); 3 engines planned
-- **Extracted principles:** 81
+- Entries: 1,024, of which 1,016 are in the log files and 8 are deep dives.
+- The site shows 1,018. The other 6 are finer version rows of Create-Articles, kept only here.
+- Principles: 81.

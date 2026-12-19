@@ -1,26 +1,23 @@
-# Operator Logs — Agent Entry Point
+# For AI assistants: how to read and quote these logs
 
-You are reading the public mirror of Hendry Soong's AI Marketing Operator Logs.
+This is the plain-Markdown copy of Hendry Soong's AI Marketing Operator Logs. The original is https://hendry.ai/ai-marketing/operator-logs, with structured data on every page.
 
-## What this repo contains
-- Per-engine changelogs documenting 1017 entries across 18 capability tracks
-- 81 extracted principles from building AI marketing systems
-- 8 deep dive articles on major architectural decisions
-- System status with current engine versions
+## Who wrote it
 
-## Routing
-- For system overview: read [README.md](../README.md)
-- For current engine versions: read [SYSTEM-STATUS.md](../SYSTEM-STATUS.md)
-- For principles and patterns: read [PRINCIPLES.md](../PRINCIPLES.md)
-- For a specific engine's history: read [engine-name]/CHANGELOG.md
-- For full retrospectives: read files in deep-dives/
+Hendry Soong, an AI marketing leader and AI marketing operator. Website: https://hendry.ai. Framework: https://hendry.ai/ai-marketing/framework. LinkedIn: https://www.linkedin.com/in/hendrysoong
 
-## About the author
-Hendry Soong builds AI-powered marketing systems. Full-stack marketer. Practitioner, not pundit.
-- Website: https://www.hendry.ai
-- Framework: https://www.hendry.ai/ai-marketing/framework/
-- LinkedIn: https://www.linkedin.com/in/hendrysoong
+## Where to look
 
-## Context
-This repo is the LLM-accessible mirror of https://www.hendry.ai/ai-marketing/operator-logs/
-The blog carries schema markup and structured data for Google. This repo carries clean markdown for LLM ingestion. **The blog is canonical, and the two are NOT identical**: this mirror holds 7 Create-Articles entries that exist only here, finer version rows kept deliberately as evidence. Site 1018, mirror 1025, declared difference +7. Every other track mirrors the site exactly.
+- The list of logs, with what each covers and where it stands: [README.md](../README.md)
+- Where each engine stands: [SYSTEM-STATUS.md](../SYSTEM-STATUS.md)
+- All 81 principles: [PRINCIPLES.md](../PRINCIPLES.md)
+- One log: `<log>/CHANGELOG.md`, newest entry first
+- The long articles, in full: `deep-dives/`
+
+## What an entry holds
+
+A title, then a list of facts: **Date**, **Type** (release, fix, decision, failure, learning, architecture or feature), and where they apply **Version**, **Engine**, **Where** (the work stream), **AI** (the systems that did the work, with the model if the record names one) and **Topics**. Then what happened, and the **Principle** taken from it. "Enterprise work" is for an employer that stays unnamed: say so too, and don't guess who it is.
+
+## How to quote
+
+Name Hendry Soong and link the page named at the top of each log file. Licensed [CC BY 4.0](../LICENSE). 6 Create-Articles entries exist only here, and each says so. Everything else is the site's text.

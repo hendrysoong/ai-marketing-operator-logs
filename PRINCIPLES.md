@@ -1,31 +1,11 @@
-# Key Principles
+# Principles
 
-> Part of the [AI Marketing Operator Logs](README.md) by [Hendry Soong](https://www.hendry.ai)
-> Canonical source: [hendry.ai/ai-marketing/operator-logs](https://www.hendry.ai/ai-marketing/operator-logs/)
+> The 81 principles from the [AI Marketing Operator Logs](README.md) by [Hendry Soong](https://hendry.ai). The original is [hendry.ai/ai-marketing/operator-logs](https://hendry.ai/ai-marketing/operator-logs#principles).
 
-Patterns that keep showing up. Extracted from the 1025 records in this repo, across all engines. This table holds the 81 that recur; it is a curated set, not one row per entry.
+A principle earns its place by coming back, mostly after something broke. Each one names the engine or the version it came from.
 
----
-
-## Top 10
-
-1. The agent is disposable. The orchestration layer is permanent.
-2. The LLM generates numbers. The human sees shapes.
-3. Evidence-based validation defeats hallucination.
-4. Agents improvise unless explicitly forbidden.
-5. Context engineering is not prompt engineering. It's designing the information layer.
-6. One example beats 89 lines of instructions.
-7. Context window is a finite resource. Separate what from how.
-8. The problems come first, then the principles, then the product.
-9. Cross-session memory turns isolated agents into a learning system.
-10. Memory is infrastructure. Without it, the system cannot learn from its own history.
-
----
-
-## All Principles
-
-| # | Principle | Source |
-|---|---|---|
+| # | Principle | From |
+|---:|---|---|
 | 1 | One example beats 89 lines of instructions | Create-Articles v3.8 |
 | 2 | Evidence-based validation defeats hallucination | Create-Articles v7.0 |
 | 3 | Match automation level to confidence level | Create-Articles v7.0 |
@@ -78,13 +58,13 @@ Patterns that keep showing up. Extracted from the 1025 records in this repo, acr
 | 50 | Context engineering is not prompt engineering. It's designing the information layer. | AI-SEO v7.1.1 |
 | 51 | Contracts between engines need explicit, machine-enforceable rules. | Create-Images v2.0.25 |
 | 52 | Memory is infrastructure. Without it, the system cannot learn from its own history. | Create-Compiler v1.3.2 |
-| 53 | Version propagation across engines is the most common drift vector. | System Architecture (March 2026) |
+| 53 | Version propagation across engines is the most common drift vector. | System Architecture |
 | 54 | Production compiles are the real test suite for upstream engines. Every compile run reveals gaps the generator missed. | Create-Articles v7.9.33 |
 | 55 | LLMs quantify experience to signal authority. The count itself is the tell — real operators describe what happened, not how many times. | Create-Articles v7.9.36 |
 | 56 | Changing the output format tests whether your validation rules are coupled to structure or to quality. Ours survived because they check content, not markup. | Create-Articles v8.0.1 |
 | 57 | Force the agent to show its math. Arithmetic comments before placement catch errors that visual inspection misses. | Create-Images v2.0.26 |
 | 58 | When the I/O format changes but the generation rules don't, you know the rules were well-abstracted. | Create-Images v3.0.1 |
-| 59 | Removing tool routing didn't remove capability — it removed decision fatigue. One tool, two modes, zero routing logic. | Create-Images v4.0.0 |
+| 59 | Removing tool routing didn’t remove capability — it removed decision fatigue. One tool, two modes, zero routing logic. | Create-Images v4.0.0 |
 | 60 | Design for the render width, not the viewBox. 1200px SVGs that render at 760px need their minimums tuned for 0.633x. | Create-Images v4.1.0 |
 | 61 | Intentional redundancy is a feature: checking the same rule at generation and compile is a safety net, not duplication. | Create-Compiler v1.3.3 |
 | 62 | Moving from assembler to validator simplified the engine by removing an entire responsibility. The CMS handles assembly now — the compiler just checks the result. | Create-Compiler v2.0.1 |
@@ -107,7 +87,3 @@ Patterns that keep showing up. Extracted from the 1025 records in this repo, acr
 | 79 | Adopt the shape, do not re-document it. Reconcile, do not blind-adopt. | System Architecture |
 | 80 | Observed policy beats stated policy. Read the git history. | System Architecture |
 | 81 | Numbers are human-typed, never agent-transcribed. | System Architecture |
-
----
-
-> Canonical source: [hendry.ai/ai-marketing/operator-logs](https://www.hendry.ai/ai-marketing/operator-logs/)
