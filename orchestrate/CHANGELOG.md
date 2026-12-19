@@ -51,11 +51,11 @@ A scheduled collector job stopped working, and its health check stayed red throu
 
 ## Work Left in Temporary Folders or on One Laptop Was Lost
 
-**Date:** 26 November to 17 December 2026
+**Date:** August to December 2026
 **Type:** Failure
 **Generation:** SYSTEM
 
-A test script, an audit's files and a whole blind test vanished from temporary folders, and 62 commits sat on one laptop for a week. The files most at risk sit on a shared cloud computer that is rebuilt from time to time, where only one folder survives. Sessions now copy their results into the project before closing, and push before anything else.
+A test script, an audit's files and a whole blind test vanished from temporary folders, and 62 commits sat on one laptop for a week. The files most at risk sit on a shared cloud computer that is rebuilt from time to time, where only one folder survives. Some sessions now copy their results into the project before they close, and the last loss shows it isn't a habit yet.
 
 **Principle:** Copy results into the project and push before you close a session.
 
@@ -321,7 +321,7 @@ A review of one design fanned out to 87 agents and hit the usage limit. 57 of th
 **Type:** Architecture
 **Generation:** SYSTEM
 
-A script takes the next registered job, locks its files, runs every check and stops with a finished change for me to approve. The first full job ran on 13 September, and four jobs ran by 7 October, each started by hand. Another AI agent offered to become the main builder. I refused a plan where I assign the builder each time, because it puts a person between the steps.
+A script takes the next registered job, locks its files, runs every check and stops with a finished change for me to approve. The first job went through the whole chain on 13 September, and four jobs reached approval by 7 October, each started by hand. Another AI agent offered to become the main builder. I refused a plan where I assign the builder each time, because it puts a person between the steps.
 
 **Principle:** Let a contest with fixed rules choose the builder instead of a person between steps.
 

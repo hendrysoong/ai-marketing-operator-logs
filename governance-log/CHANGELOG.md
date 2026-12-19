@@ -27,7 +27,7 @@ The handoff file every session reads first went stale three times, once by three
 **Type:** Failure
 **Generation:** SYSTEM
 
-Any agent reading the engines on GitHub got July's version, because the work sat on a side branch. Three commits there, the oldest from 7 November, had never been pushed and existed only on this Mac. On 17 December we pushed 54 commits to main for the first time since 24 July. That started the automatic checks, written on 27 August, for the first time, and whether they passed isn't known yet.
+Any agent reading the engines on GitHub got July's version, because the work sat on a side branch. Three commits there, the oldest from 7 November, existed only on this Mac. On 17 December we pushed 54 commits to main, the first push since 24 July. That ran the automatic checks, written in August, for the first time. The engine checks passed, and the canon check was skipped, because it can't read the canon yet.
 
 **Principle:** A check that never ran on main has proved nothing, so push before you trust it.
 
@@ -331,7 +331,7 @@ The log of every prompt and tool call is written per project and never per sessi
 
 ## The Owner Had to Repeat That the Agent Should Stop Asking
 
-**Date:** 31 August 2026
+**Date:** August to December 2026
 **Type:** Decision
 **Generation:** SYSTEM
 

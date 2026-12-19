@@ -27,7 +27,7 @@ A nightly routine saves the day's decisions and lessons to Mem0 around 19:00, wi
 **Type:** Architecture
 **Generation:** SYSTEM
 
-The published entry said hendry.ai, growthsetting and a third site run on the same stack of Neon, Payload and Vercel. On 17 December hendry.ai dropped its CMS and all its database code, and it now builds from files alone. The growthsetting site still runs the stack. A count on 16 September showed its CMS held one edited sentence, so its removal is planned and waits for my yes.
+The published entry said hendry.ai, growthsetting and a third site run on the same stack of Neon, Payload and Vercel. On 17 December hendry.ai dropped its CMS and its database code, and now builds from files alone. The growthsetting site still runs Payload on Vercel, with its database on Supabase since April. A count on 16 September showed its CMS held one edited sentence, so its removal is planned and waits for my yes.
 
 **Principle:** Re-check a stack claim each time a site leaves the stack.
 
@@ -177,7 +177,7 @@ The published entry said bundled context starts drifting. For code, that turned 
 
 ## The Repository Said Two Tools, the Live Server Had Five
 
-**Date:** 17 September 2026
+**Date:** September to October 2026
 **Type:** Learning
 **Generation:** SYSTEM
 

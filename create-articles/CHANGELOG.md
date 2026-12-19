@@ -83,7 +83,7 @@ I said lines in boxes, borders and dividers look AI generated. A script opened a
 **Type:** Feature
 **Generation:** GEN 3
 
-The pages of hendry.ai moved to one design in five steps: rules, homepage, frame, directories and articles. Each step was one pull request on my word, tried behind a switch on the real page, and the old design stays a setting away. Filling in the mock-ups once erased the other versions, so alternatives now get their own file. The new homepage counts its numbers from the site's content, and a check fails if they drift.
+The site's pages moved to one design in five steps: rules, homepage, frame, directories and articles. They went out one at a time on my word, and each page step was tried behind a switch, so the old design stays a setting away. Filling in the mock-ups once erased the other versions, so alternatives now get their own file. The new homepage counts its numbers from the content, and a check fails if they drift.
 
 **Principle:** Move a site in steps behind switches, so the old design stays one setting away.
 

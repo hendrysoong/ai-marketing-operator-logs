@@ -62,6 +62,8 @@ The system uses context engineering as its core discipline: designing the inform
 | Create-Articles-Replicate | Portable content engine tested on 3 brands | v3.0 | Production |
 | Listen-Competitors-Replicate | Portable competitive intel for other brands | v1.0 | Validated |
 
+Six more systems keep logs here and carry no version number: Context, Orchestrate, Data, Signal, Distribute, and the Skills Benchmark. All six were built in 2026.
+
 Three more engines are planned (working titles): **Listen-Account**, **Signal-Account**, and **Data-Engine**. They have no log entries yet, so they do not appear in the capability readout above.
 
 ---
