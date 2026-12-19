@@ -1,6 +1,10 @@
 # Building an AI-Native Content Marketing Function
 
+A field report on the first working layer: one operator building a governed content pipeline across writing, imagery, compilation, and publishing—with shared context, a headless CMS, and a human in the loop.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/build-log-001-content-system](https://hendry.ai/ai-marketing/operator-logs/build-log-001-content-system), by [Hendry Soong](https://hendry.ai). Published 15 April 2026, updated 14 July 2026. Part of the [AI Marketing Operator Logs](../README.md).
+
+**Key takeaway:** The gap between knowing what to build and building it closed when coding agents matured. A technical marketer with the right tools can now build production systems that previously required a full engineering team.
 
 **In short:** The typical content marketing function runs around $366,000 a year: a marketing leader at $150K directing a $216K execution team. That team breaks down as two in-house FTEs (writer, designer) plus three agency retainers (SEO, translation, web maintenance). A website build adds another $5,000 to $50,000 one-time. This build log documents what augmenting that with AI agents looks like: a hybrid operator at $150K directing three implementation capabilities at under $12,000 a year in tools, translation at under $1 per article via DeepL, and a headless website built with coding agents. Most teams should plan for 30 to 35 percent net savings after QA time, governance overhead, and token scaling. The 56 percent / $204K headline is the ceiling a solo operator reaches on their own brand, running their own content without client-facing approval cycles. If you are a business leader evaluating whether AI-native marketing execution is real or a thought experiment, this is the field report.
 

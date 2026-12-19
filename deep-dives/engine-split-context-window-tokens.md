@@ -1,8 +1,10 @@
 # The Engine Split: Context Window Survival at 84K Tokens
 
+At 84,312 tokens my AI content engine lost its context in the middle of an article, so I split it into three.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/engine-split-context-window-tokens](https://hendry.ai/ai-marketing/operator-logs/engine-split-context-window-tokens), by [Hendry Soong](https://hendry.ai). Published 3 March 2026, updated 25 March 2026. Part of the [AI Marketing Operator Logs](../README.md).
 
-**In short:** My AI content engine hit 84,312 tokens and Claude’s context compaction triggered mid-generation. The fix: split one monolithic engine into three (Create-Articles at 69K, Create-Images at 42K, Create-Compiler at 10K), connected by 6 integration contracts and a closed-loop feedback system. This is the build log of that split, with version numbers, failure evidence, and the principles I extracted.
+**In short:** The three are Create-Articles at 69K tokens, Create-Images at 42K, and Create-Compiler at 10K, connected by 6 integration contracts and a closed-loop feedback system. This is the build log of that split, with version numbers, failure evidence, and the principles I extracted.
 
 ## The Breaking Point: 84K Tokens and Counting
 

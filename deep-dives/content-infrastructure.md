@@ -1,8 +1,10 @@
 # The Missing Layer Between Your AI Systems and Your Website
 
+In February 2026 I checked eight content platforms for what AI agents need: structured content, an open API, and data you own.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/content-infrastructure](https://hendry.ai/ai-marketing/operator-logs/content-infrastructure), by [Hendry Soong](https://hendry.ai). Published 28 February 2026, updated 25 March 2026. Part of the [AI Marketing Operator Logs](../README.md).
 
-**In short:** Your AI tools generate content. Your CMS stores it as HTML blobs that no agent can query or write to. After evaluating eight CMS platforms against three requirements (structured content, API access, data ownership), the gap is clear: most platforms deliver two out of three. For teams building agentic marketing systems that assemble articles, ads, case studies, and landing pages from the same content, the CMS is the unexamined bottleneck.
+**In short:** Most platforms deliver two of the three. Your AI tools generate content, and your CMS stores it as HTML blobs that no agent can query or write to. For teams building agentic marketing systems that assemble articles, ads, case studies, and landing pages from the same content, the CMS is the unexamined bottleneck.
 
 ## Where the Engine Stops
 

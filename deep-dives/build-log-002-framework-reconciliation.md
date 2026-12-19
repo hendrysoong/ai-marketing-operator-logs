@@ -1,6 +1,10 @@
 # Build Log 002: Why I Rebuilt the AI Marketing Framework
 
+A field report on the production failures that changed the 2025 model, followed by 180 guarded CMS edits and five acceptance layers that brought its public surfaces back into agreement.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/build-log-002-framework-reconciliation](https://hendry.ai/ai-marketing/operator-logs/build-log-002-framework-reconciliation), by [Hendry Soong](https://hendry.ai). Published 15 July 2026, updated 7 August 2026. Part of the [AI Marketing Operator Logs](../README.md).
+
+**Key takeaway:** The article update became a system-wide consistency repair. The model, readiness ledger, public surfaces, permissions, and evidence now move as one release while private receipts stay inside their disclosure boundary.
 
 **In short:** I started by updating one article and ended up reconciling an operating model across code, content, metadata, schema, and machine-readable pages. Production separated governed Context, eight marketing engines, Orchestrate, Replicate, and two system-wide spines. The work now spans personal, multi-brand, and enterprise environments; this release covered 180 guarded edits, 25 live checks, and a 121-route build, but it did not capture enough cost data for a monetary ROI claim.
 

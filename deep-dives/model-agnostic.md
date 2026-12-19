@@ -1,8 +1,10 @@
 # Why Your AI Marketing System Should Be Model-Agnostic
 
+Keep your context files, rules, and structure outside the model, and you can swap Claude, GPT, or Gemini without rebuilding.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/model-agnostic-ai-marketing](https://hendry.ai/ai-marketing/operator-logs/model-agnostic-ai-marketing), by [Hendry Soong](https://hendry.ai). Published 8 March 2026, updated 26 March 2026. Part of the [AI Marketing Operator Logs](../README.md).
 
-**In short:** Platform dependency always ends the same way. After watching the same collapse play out across every platform era, here is why I build AI marketing systems that treat models as swappable execution layers. The model is the runtime. The system — context files, validation rules, output structures — is the asset.
+**In short:** Platform dependency always ends the same way. After watching the same collapse play out across every platform era, here is why I build AI marketing systems that treat models as swappable execution layers. The model is the runtime. The system is the asset.
 
 ## Platform Collapses I Watched from Inside the Industry
 

@@ -1,8 +1,10 @@
 # 23 Iterations in 32 Days: How I Built a Production AI Content System
 
-> The full text of [hendry.ai/ai-marketing/operator-logs/build-production-ai-content-system](https://hendry.ai/ai-marketing/operator-logs/build-production-ai-content-system), by [Hendry Soong](https://hendry.ai). Published 26 January 2026, updated 25 March 2026. Part of the [AI Marketing Operator Logs](../README.md).
+It took 23 versions in 32 days to get my AI content system stable, and one good example beat 89 lines of instructions.
 
-**In short:** Building a production AI content system took 23 versions over 32 days. Now at Gen 3 stable (v7.9.11). The biggest lessons: one example beats 89 lines of instructions, LLMs lie about validation results, and context engineering matters more than prompt engineering. The system works because it failed 22 times first.
+> The full text of [hendry.ai/ai-marketing/operator-logs/build-production-ai-content-system](https://hendry.ai/ai-marketing/operator-logs/build-production-ai-content-system), by [Hendry Soong](https://hendry.ai). Published 26 January 2026, updated 19 December 2026. Part of the [AI Marketing Operator Logs](../README.md).
+
+**In short:** The other lessons: LLMs lie about validation results, and context engineering matters more than prompt engineering. The system works because it failed 22 times first. This article stops at version 7.9.11, and the operator log carries on from there.
 
 ## The Version Timeline
 
@@ -213,7 +215,7 @@ Each version fixed something the previous version broke. v3.8 broke simplicity, 
 
 The value isn’t in the folder structure or the validation rules. The value is in the judgment developed through dozens of cycles of building, breaking, and debugging.
 
-The 23 iterations weren’t a sign of poor planning. They were the methodology. You can’t design around LLM failure modes you haven’t encountered yet. The system continues evolving past v7.0.3 (now at v7.9.11 with visual refinements complete), but the principles extracted from these iterations remain the foundation.
+The 23 iterations weren’t a sign of poor planning. They were the methodology. You can’t design around LLM failure modes you haven’t encountered yet. The system continues evolving past v7.0.3 (this article stops at v7.9.11), but the principles extracted from these iterations remain the foundation.
 
 ## Questions and answers
 

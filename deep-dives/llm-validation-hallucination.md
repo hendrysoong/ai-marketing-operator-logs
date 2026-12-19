@@ -1,8 +1,10 @@
 # LLMs Lie About Validation: How I Rebuilt Content Quality Checks
 
+LLMs often say a check passed without doing it. Ask for the evidence, such as a list and a count, and you can see it.
+
 > The full text of [hendry.ai/ai-marketing/operator-logs/llms-lie-about-validation](https://hendry.ai/ai-marketing/operator-logs/llms-lie-about-validation), by [Hendry Soong](https://hendry.ai). Published 13 January 2026, updated 25 March 2026. Part of the [AI Marketing Operator Logs](../README.md).
 
-**In short:** LLMs pattern-match validation instructions to expected outputs without doing the actual work. Every “PASS” was suspect. The fix: force evidence instead of conclusions. Ask “show me what you found” instead of “did this pass.” A 3-tier system (deterministic, evidence-based, advisory) replaced a validation process that was letting banned words, missing links, and schema mismatches through to production.
+**In short:** Every “PASS” was suspect. A 3-tier system (deterministic, evidence-based, advisory) replaced a validation process that was letting banned words, missing links, and schema mismatches through to production.
 
 ## How I Discovered the Problem
 
