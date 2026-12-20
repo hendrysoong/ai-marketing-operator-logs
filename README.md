@@ -37,7 +37,7 @@ The long versions, in full.
 | Title | Date | Read it |
 |---|---|---|
 | Build Log 002: Why I Rebuilt the AI Marketing Framework | July 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/build-log-002-framework-reconciliation), [here](deep-dives/build-log-002-framework-reconciliation.md) |
-| Build Log #1: Content System | April 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/build-log-001-content-system), [here](deep-dives/build-log-001-content-system.md) |
+| Build Log 001: Building an AI-Native Content Marketing Function | April 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/build-log-001-content-system), [here](deep-dives/build-log-001-content-system.md) |
 | Why Your AI Marketing System Should Be Model-Agnostic | March 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/model-agnostic-ai-marketing), [here](deep-dives/model-agnostic.md) |
 | The Missing Layer Between Your AI Systems and Your Website | February 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/content-infrastructure), [here](deep-dives/content-infrastructure.md) |
 | The Engine Split: Context Window Survival at 84K Tokens | February 2026 | [On hendry.ai](https://hendry.ai/ai-marketing/operator-logs/engine-split-context-window-tokens), [here](deep-dives/engine-split-context-window-tokens.md) |

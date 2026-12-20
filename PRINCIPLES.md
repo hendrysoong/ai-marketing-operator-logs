@@ -2,7 +2,7 @@
 
 > The 81 principles from the [AI Marketing Operator Logs](README.md) by [Hendry Soong](https://hendry.ai). The original is [hendry.ai/ai-marketing/operator-logs](https://hendry.ai/ai-marketing/operator-logs#principles).
 
-A principle earns its place by coming back, mostly after something broke. Each one names the engine or the version it came from.
+A principle usually earned its place on the list after something broke. Each one names the engine or the version it came from.
 
 | # | Principle | From |
 |---:|---|---|
@@ -67,7 +67,7 @@ A principle earns its place by coming back, mostly after something broke. Each o
 | 59 | Removing tool routing didn’t remove capability — it removed decision fatigue. One tool, two modes, zero routing logic. | Create-Images v4.0.0 |
 | 60 | Design for the render width, not the viewBox. 1200px SVGs that render at 760px need their minimums tuned for 0.633x. | Create-Images v4.1.0 |
 | 61 | Intentional redundancy is a feature: checking the same rule at generation and compile is a safety net, not duplication. | Create-Compiler v1.3.3 |
-| 62 | Moving from assembler to validator simplified the engine by removing an entire responsibility. The CMS handles assembly now — the compiler just checks the result. | Create-Compiler v2.0.1 |
+| 62 | Moving from assembler to validator simplified the engine by removing an entire responsibility. The CMS handled assembly then, and the compiler only checked the result. | Create-Compiler v2.0.1 |
 | 63 | Version bumps are cross-engine operations. Grep all repos after every bump, not just the changed engine. | System Architecture |
 | 64 | Shared context files need one canonical location. Per-engine copies drift with every version bump. | System Architecture |
 | 65 | Centralise context once. When the same file lives in 3 engines, it diverges in 3 directions. | System Architecture |
